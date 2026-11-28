@@ -1,15 +1,15 @@
 {
- "at": "2026-11-28T21:55:21+00:00",
+ "at": "2026-11-28T21:58:21+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10215,
- "skipped_redeemable_or_no_outcome": 9700,
- "under_min_value": 291,
+ "rows": 10206,
+ "skipped_redeemable_or_no_outcome": 9706,
+ "under_min_value": 279,
  "already_ended": 5,
  "ends_too_late": 48,
- "kept": 171,
+ "kept": 168,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,28 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
-  "outcome": "Yes",
+  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
+  "outcome": "THUNDER dOWNUNDER",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-06-03",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
-   "pick": "Yes",
-   "price": 0.135,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 13000,
-   "names": [
-    "Cheongkokhin",
-    "dromedaryy"
-   ],
-   "game_start": null,
-   "end_date": "2026-11-30",
-   "event_slug": "next-prime-minister-of-spain-20260625005215443"
-  }
- ]
+ "leans_not_alerts": []
 }
