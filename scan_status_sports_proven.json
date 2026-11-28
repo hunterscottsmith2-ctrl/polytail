@@ -1,15 +1,15 @@
 {
- "at": "2026-11-28T13:43:13+00:00",
+ "at": "2026-11-28T13:46:15+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
- "rows": 12270,
+ "rows": 12271,
  "skipped_redeemable_or_no_outcome": 12138,
  "under_min_value": 110,
  "already_ended": 0,
  "ends_too_late": 6,
- "kept": 16,
+ "kept": 17,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
+  "outcome": "Liquid",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-10-19",
   "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "Frosinone Calcio vs. Parma Calcio 1913: O/U 3.5",
    "pick": "Over",
-   "price": 0.525,
+   "price": 0.535,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 50196,
+   "total_value": 51152,
    "names": [
     "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
     "ax2026"
