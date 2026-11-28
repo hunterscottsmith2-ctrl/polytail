@@ -1,12 +1,12 @@
 {
- "at": "2026-11-28T22:28:20+00:00",
+ "at": "2026-11-28T22:31:21+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10199,
+ "rows": 10198,
  "skipped_redeemable_or_no_outcome": 9716,
- "under_min_value": 263,
+ "under_min_value": 262,
  "already_ended": 5,
  "ends_too_late": 48,
  "kept": 167,
@@ -60,5 +60,21 @@
   "end_date": "2026-08-29",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
+   "pick": "Yes",
+   "price": 0.134,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 12904,
+   "names": [
+    "Cheongkokhin",
+    "dromedaryy"
+   ],
+   "game_start": null,
+   "end_date": "2026-11-30",
+   "event_slug": "next-prime-minister-of-spain-20260625005215443"
+  }
+ ]
 }
