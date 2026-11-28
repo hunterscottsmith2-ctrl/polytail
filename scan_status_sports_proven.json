@@ -1,12 +1,12 @@
 {
- "at": "2026-11-28T13:46:15+00:00",
+ "at": "2026-11-28T13:49:13+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
- "rows": 12271,
- "skipped_redeemable_or_no_outcome": 12138,
- "under_min_value": 110,
+ "rows": 12272,
+ "skipped_redeemable_or_no_outcome": 12137,
+ "under_min_value": 112,
  "already_ended": 0,
  "ends_too_late": 6,
  "kept": 17,
@@ -64,10 +64,10 @@
   {
    "title": "Frosinone Calcio vs. Parma Calcio 1913: O/U 3.5",
    "pick": "Over",
-   "price": 0.535,
+   "price": 0.525,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 51152,
+   "total_value": 50196,
    "names": [
     "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
     "ax2026"
