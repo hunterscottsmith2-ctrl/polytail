@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T09:49:50+00:00",
+ "at": "2026-11-29T09:52:51+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10230,
+ "rows": 10232,
  "skipped_redeemable_or_no_outcome": 9745,
- "under_min_value": 265,
+ "under_min_value": 266,
  "already_ended": 5,
  "ends_too_late": 48,
- "kept": 167,
+ "kept": 168,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
-  "outcome": "THUNDER dOWNUNDER",
+  "title": "Will AC Monza win on 2026-08-29?",
+  "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-03",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
+   "pick": "PVISION",
+   "price": 0.695,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 12514,
+   "names": [
+    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
+    "darkumbreon88"
+   ],
+   "game_start": "2026-11-29T10:30+00:00",
+   "end_date": "2026-11-29",
+   "event_slug": "cs2-imp11-pv-2026-11-29"
+  }
+ ]
 }

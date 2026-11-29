@@ -1,5 +1,21 @@
 {
- "at": "2026-11-29T09:49:50+00:00",
+ "at": "2026-11-29T09:52:51+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
+   "pick": "PVISION",
+   "price": 0.695,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 12514,
+   "names": [
+    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
+    "darkumbreon88"
+   ],
+   "game_start": "2026-11-29T10:30+00:00",
+   "end_date": "2026-11-29",
+   "event_slug": "cs2-imp11-pv-2026-11-29"
+  }
+ ]
 }
