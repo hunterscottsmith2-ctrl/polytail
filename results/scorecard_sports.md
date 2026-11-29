@@ -1,6 +1,6 @@
-# 🏈 PolyTail Sports live scorecard (2026-11-22)
+# 💰🏈 PolyTail Sports Profit Floor live scorecard (2026-11-29)
 
-(Counting alerts since 2026-11-20 20:25 UTC — current rules)
+(Counting alerts since 2026-11-28 01:30 UTC — current rules)
 Alerts graded: 0 settled, 0 still open
 
-Older-rule alerts (not counted): 70 settled, -4.7% per bet
+Older-rule alerts (not counted): 81 settled, -1.8% per bet
