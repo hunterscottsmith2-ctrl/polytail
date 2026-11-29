@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T16:26:09+00:00",
+ "at": "2026-11-29T16:29:10+00:00",
  "wallets_watched": 59,
  "signals": 0,
- "most_wallets_on_one_side": 1,
+ "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
- "rows": 12343,
+ "rows": 12344,
  "skipped_redeemable_or_no_outcome": 12178,
  "under_min_value": 150,
  "already_ended": 0,
  "ends_too_late": 6,
- "kept": 9,
+ "kept": 10,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Will Arsenal FC win on 2026-11-29?",
+   "pick": "No",
+   "price": 0.525,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 40415,
+   "names": [
+    "TheOpportunist",
+    "tian888"
+   ],
+   "game_start": "2026-11-29T16:30+00:00",
+   "end_date": "2026-11-29",
+   "event_slug": "epl-ars-mac-2026-11-29"
+  }
+ ]
 }

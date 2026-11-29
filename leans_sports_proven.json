@@ -1,5 +1,21 @@
 {
- "at": "2026-11-29T16:26:09+00:00",
+ "at": "2026-11-29T16:29:10+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Will Arsenal FC win on 2026-11-29?",
+   "pick": "No",
+   "price": 0.525,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 40415,
+   "names": [
+    "TheOpportunist",
+    "tian888"
+   ],
+   "game_start": "2026-11-29T16:30+00:00",
+   "end_date": "2026-11-29",
+   "event_slug": "epl-ars-mac-2026-11-29"
+  }
+ ]
 }
