@@ -1,12 +1,12 @@
 {
- "at": "2026-11-29T10:04:51+00:00",
+ "at": "2026-11-29T10:07:52+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10225,
- "skipped_redeemable_or_no_outcome": 9748,
- "under_min_value": 258,
+ "rows": 10226,
+ "skipped_redeemable_or_no_outcome": 9746,
+ "under_min_value": 261,
  "already_ended": 5,
  "ends_too_late": 48,
  "kept": 166,
@@ -53,28 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-   "pick": "PVISION",
-   "price": 0.695,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 12514,
-   "names": [
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-    "darkumbreon88"
-   ],
-   "game_start": "2026-11-29T10:05+00:00",
-   "end_date": "2026-11-29",
-   "event_slug": "cs2-imp11-pv-2026-11-29"
-  }
- ]
+ "leans_not_alerts": []
 }
