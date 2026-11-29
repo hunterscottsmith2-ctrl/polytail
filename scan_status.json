@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T12:11:17+00:00",
+ "at": "2026-11-29T12:14:18+00:00",
  "wallets_watched": 51,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 40,
- "rows": 9984,
+ "rows": 9987,
  "skipped_redeemable_or_no_outcome": 8890,
- "under_min_value": 834,
+ "under_min_value": 836,
  "already_ended": 1,
  "ends_too_late": 18,
- "kept": 241,
+ "kept": 242,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-06-13",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -101,6 +101,21 @@
    "names": [
     "033033033",
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
+  },
+  {
+   "title": "Will Ethereum reach $3,000 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 9629,
+   "names": [
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "033033033"
    ],
    "game_start": null,
    "end_date": "2026-12-01",
