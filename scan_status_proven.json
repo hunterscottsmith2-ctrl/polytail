@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T19:47:18+00:00",
+ "at": "2026-11-29T19:50:18+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10298,
- "skipped_redeemable_or_no_outcome": 9814,
- "under_min_value": 264,
+ "rows": 10299,
+ "skipped_redeemable_or_no_outcome": 9813,
+ "under_min_value": 267,
  "already_ended": 5,
  "ends_too_late": 49,
- "kept": 166,
+ "kept": 165,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,28 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
+  "title": "Will France win on 2026-06-16?",
+  "outcome": "No",
   "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-06-16",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
-   "pick": "Yes",
-   "price": 0.143,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 13599,
-   "names": [
-    "Cheongkokhin",
-    "dromedaryy"
-   ],
-   "game_start": null,
-   "end_date": "2026-11-30",
-   "event_slug": "next-prime-minister-of-spain-20260625005215443"
-  }
- ]
+ "leans_not_alerts": []
 }
