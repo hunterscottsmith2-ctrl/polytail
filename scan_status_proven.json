@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T10:01:52+00:00",
+ "at": "2026-11-29T10:04:51+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10229,
- "skipped_redeemable_or_no_outcome": 9745,
- "under_min_value": 263,
+ "rows": 10225,
+ "skipped_redeemable_or_no_outcome": 9748,
+ "under_min_value": 258,
  "already_ended": 5,
  "ends_too_late": 48,
- "kept": 168,
+ "kept": 166,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -72,7 +72,7 @@
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "darkumbreon88"
    ],
-   "game_start": "2026-11-29T10:30+00:00",
+   "game_start": "2026-11-29T10:05+00:00",
    "end_date": "2026-11-29",
    "event_slug": "cs2-imp11-pv-2026-11-29"
   }
