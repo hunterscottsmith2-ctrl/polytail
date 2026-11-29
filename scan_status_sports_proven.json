@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T13:32:10+00:00",
+ "at": "2026-11-29T13:35:11+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 1,
  "wallets_with_rows": 53,
- "rows": 12350,
- "skipped_redeemable_or_no_outcome": 12191,
- "under_min_value": 140,
+ "rows": 12352,
+ "skipped_redeemable_or_no_outcome": 12190,
+ "under_min_value": 142,
  "already_ended": 0,
  "ends_too_late": 6,
- "kept": 13,
+ "kept": 14,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
-  "outcome_index": 1,
+  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
+  "outcome": "THUNDER dOWNUNDER",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-06-03",
   "redeemable": true
  },
  "leans_not_alerts": []
