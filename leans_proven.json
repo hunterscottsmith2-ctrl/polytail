@@ -1,14 +1,14 @@
 {
- "at": "2026-11-29T19:35:19+00:00",
+ "at": "2026-11-29T19:38:18+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
    "title": "Will Pedro S\u00e1nchez be the next Prime Minister of Spain?",
    "pick": "Yes",
-   "price": 0.157,
+   "price": 0.155,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 15175,
+   "total_value": 14941,
    "names": [
     "Cheongkokhin",
     "dromedaryy"
