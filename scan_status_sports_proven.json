@@ -1,15 +1,15 @@
 {
- "at": "2026-11-29T20:05:22+00:00",
+ "at": "2026-11-29T20:08:22+00:00",
  "wallets_watched": 59,
  "signals": 0,
- "most_wallets_on_one_side": 1,
+ "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
  "rows": 12366,
  "skipped_redeemable_or_no_outcome": 12180,
- "under_min_value": 162,
+ "under_min_value": 161,
  "already_ended": 0,
  "ends_too_late": 6,
- "kept": 18,
+ "kept": 19,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will France win on 2026-06-16?",
-  "outcome": "No",
-  "outcome_index": 1,
+  "title": "Will AC Monza win on 2026-08-29?",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-16",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "FC Porto vs. Sporting CP: O/U 2.5",
+   "pick": "Over",
+   "price": 0.515,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 43951,
+   "names": [
+    "nb1985",
+    "ax2026"
+   ],
+   "game_start": "2026-11-29T20:30+00:00",
+   "end_date": "2026-11-29",
+   "event_slug": "por-por-spo-2026-11-29-more-markets"
+  }
+ ]
 }
