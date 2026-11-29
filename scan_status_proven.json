@@ -1,12 +1,12 @@
 {
- "at": "2026-11-29T19:53:18+00:00",
+ "at": "2026-11-29T19:56:18+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10299,
- "skipped_redeemable_or_no_outcome": 9813,
- "under_min_value": 267,
+ "rows": 10297,
+ "skipped_redeemable_or_no_outcome": 9814,
+ "under_min_value": 264,
  "already_ended": 5,
  "ends_too_late": 49,
  "kept": 165,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Will France win on 2026-06-16?",
+  "outcome": "No",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-06-16",
   "redeemable": true
  },
  "leans_not_alerts": []
