@@ -1,5 +1,81 @@
 {
- "at": "2026-11-28T23:58:30+00:00",
+ "at": "2026-11-29T00:01:30+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Will XRP reach $3.00 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 167181,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-xrp-hit-in-november-2026"
+  },
+  {
+   "title": "Will Ethereum reach $3,100 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 59816,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
+  },
+  {
+   "title": "Will Ethereum reach $3,500 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 42585,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
+  },
+  {
+   "title": "Will XRP reach $2.60 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 6372,
+   "names": [
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
+    "033033033"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-xrp-hit-in-november-2026"
+  },
+  {
+   "title": "Will XRP reach $2.80 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 6334,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-xrp-hit-in-november-2026"
+  }
+ ]
 }
