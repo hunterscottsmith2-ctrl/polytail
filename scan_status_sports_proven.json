@@ -1,11 +1,11 @@
 {
- "at": "2026-11-30T09:23:42+00:00",
+ "at": "2026-11-30T09:26:43+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 1,
- "wallets_with_rows": 53,
- "rows": 12351,
- "skipped_redeemable_or_no_outcome": 12288,
+ "wallets_with_rows": 52,
+ "rows": 12343,
+ "skipped_redeemable_or_no_outcome": 12280,
  "under_min_value": 54,
  "already_ended": 0,
  "ends_too_late": 6,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will France win on 2026-06-16?",
-  "outcome": "No",
-  "outcome_index": 1,
+  "title": "Will AC Monza win on 2026-08-29?",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-16",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": []
