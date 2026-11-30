@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T14:09:03+00:00",
+ "at": "2026-11-30T14:12:04+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -110,10 +110,10 @@
   {
    "title": "Will XRP reach $2.80 in November?",
    "pick": "No",
-   "price": 1.0,
+   "price": 0.999,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 6334,
+   "total_value": 6328,
    "names": [
     "033033033",
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
