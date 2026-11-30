@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T12:12:04+00:00",
+ "at": "2026-11-30T12:15:03+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -50,10 +50,10 @@
   {
    "title": "Will Ethereum reach $3,000 in November?",
    "pick": "No",
-   "price": 1.0,
+   "price": 0.999,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 9629,
+   "total_value": 9624,
    "names": [
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "033033033"
