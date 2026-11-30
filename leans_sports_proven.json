@@ -1,14 +1,14 @@
 {
- "at": "2026-11-30T22:48:26+00:00",
+ "at": "2026-11-30T22:51:25+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
    "title": "Nuggets vs. Pistons",
    "pick": "Pistons",
-   "price": 0.605,
+   "price": 0.625,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 37893,
+   "total_value": 39145,
    "names": [
     "shekelmeister",
     "darkumbreon88"
