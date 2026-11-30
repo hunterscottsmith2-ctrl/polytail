@@ -1,12 +1,12 @@
 {
- "at": "2026-11-30T23:48:25+00:00",
+ "at": "2026-11-30T23:51:27+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 52,
- "rows": 12375,
+ "rows": 12376,
  "skipped_redeemable_or_no_outcome": 12231,
- "under_min_value": 126,
+ "under_min_value": 127,
  "already_ended": 0,
  "ends_too_late": 6,
  "kept": 12,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
-  "outcome": "THUNDER dOWNUNDER",
+  "title": "Will AC Monza win on 2026-08-29?",
+  "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-03",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": [
