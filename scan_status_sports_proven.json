@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T23:15:26+00:00",
+ "at": "2026-11-30T23:18:25+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will England win the 2026 FIFA World Cup?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-07-20",
   "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "Nuggets vs. Pistons",
    "pick": "Pistons",
-   "price": 0.625,
+   "price": 0.635,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 39145,
+   "total_value": 39772,
    "names": [
     "shekelmeister",
     "darkumbreon88"
