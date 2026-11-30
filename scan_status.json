@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T14:39:04+00:00",
+ "at": "2026-11-30T14:42:04+00:00",
  "wallets_watched": 51,
  "signals": 0,
  "most_wallets_on_one_side": 3,
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-25",
+  "redeemable": true
  },
  "leans_not_alerts": [
   {
@@ -122,6 +122,21 @@
    "event_slug": "what-price-will-ethereum-hit-in-november-2026"
   },
   {
+   "title": "Will XRP reach $2.80 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 15378,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-xrp-hit-in-november-2026"
+  },
+  {
    "title": "Will XRP reach $2.00 in November?",
    "pick": "No",
    "price": 1.0,
@@ -161,21 +176,6 @@
    "names": [
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "033033033"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  },
-  {
-   "title": "Will XRP reach $2.80 in November?",
-   "pick": "No",
-   "price": 0.999,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 6328,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
    ],
    "game_start": null,
    "end_date": "2026-12-01",

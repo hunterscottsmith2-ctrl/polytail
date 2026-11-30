@@ -1,5 +1,5 @@
 {
- "at": "2026-11-30T14:39:04+00:00",
+ "at": "2026-11-30T14:42:04+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -63,6 +63,21 @@
    "event_slug": "what-price-will-ethereum-hit-in-november-2026"
   },
   {
+   "title": "Will XRP reach $2.80 in November?",
+   "pick": "No",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 15378,
+   "names": [
+    "033033033",
+    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-01",
+   "event_slug": "what-price-will-xrp-hit-in-november-2026"
+  },
+  {
    "title": "Will XRP reach $2.00 in November?",
    "pick": "No",
    "price": 1.0,
@@ -102,21 +117,6 @@
    "names": [
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
     "033033033"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  },
-  {
-   "title": "Will XRP reach $2.80 in November?",
-   "pick": "No",
-   "price": 0.999,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 6328,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
    ],
    "game_start": null,
    "end_date": "2026-12-01",
