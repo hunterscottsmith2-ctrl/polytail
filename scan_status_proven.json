@@ -1,14 +1,14 @@
 {
- "at": "2026-11-30T17:03:04+00:00",
+ "at": "2026-11-30T17:06:05+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
  "rows": 10263,
- "skipped_redeemable_or_no_outcome": 9847,
+ "skipped_redeemable_or_no_outcome": 9848,
  "under_min_value": 218,
  "already_ended": 5,
- "ends_too_late": 51,
+ "ends_too_late": 50,
  "kept": 142,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
-  "outcome": "THUNDER dOWNUNDER",
-  "outcome_index": 0,
+  "title": "Will France win on 2026-06-16?",
+  "outcome": "No",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-06-03",
+  "end_date": "2026-06-16",
   "redeemable": true
  },
  "leans_not_alerts": []
