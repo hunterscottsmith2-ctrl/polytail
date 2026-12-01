@@ -1,14 +1,29 @@
 {
- "at": "2026-12-01T08:09:38+00:00",
+ "at": "2026-12-01T08:12:39+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
-   "title": "Counter-Strike: 100 Thieves vs FlyQuest - Map 1 Winner",
+   "title": "Map Handicap: 100T (-1.5) vs FlyQuest (+1.5)",
    "pick": "100 Thieves",
-   "price": 0.595,
+   "price": 0.405,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 16528,
+   "total_value": 29086,
+   "names": [
+    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
+    "lonmi2511"
+   ],
+   "game_start": "2026-12-01T08:30+00:00",
+   "end_date": "2026-12-01",
+   "event_slug": "cs2-100t-fly-2026-12-01"
+  },
+  {
+   "title": "Counter-Strike: 100 Thieves vs FlyQuest - Map 1 Winner",
+   "pick": "100 Thieves",
+   "price": 0.585,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 16264,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "lonmi2511"
