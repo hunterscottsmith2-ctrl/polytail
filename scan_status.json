@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T00:39:33+00:00",
+ "at": "2026-12-01T00:42:33+00:00",
  "wallets_watched": 51,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 40,
  "rows": 9975,
  "skipped_redeemable_or_no_outcome": 8917,
- "under_min_value": 804,
+ "under_min_value": 803,
  "already_ended": 2,
  "ends_too_late": 16,
- "kept": 236,
+ "kept": 237,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-25",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
