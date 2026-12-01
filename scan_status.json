@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T21:04:27+00:00",
+ "at": "2026-12-01T21:07:24+00:00",
  "wallets_watched": 51,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 40,
  "rows": 9900,
  "skipped_redeemable_or_no_outcome": 8921,
- "under_min_value": 766,
+ "under_min_value": 765,
  "already_ended": 0,
  "ends_too_late": 16,
- "kept": 197,
+ "kept": 198,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-13",
+  "redeemable": true
  },
  "leans_not_alerts": []
 }
