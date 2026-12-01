@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T03:54:49+00:00",
+ "at": "2026-12-01T03:57:43+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -8,7 +8,7 @@
    "price": 1.0,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 244410,
+   "total_value": 244413,
    "names": [
     "033033033",
     "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
