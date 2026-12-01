@@ -1,12 +1,12 @@
 {
- "at": "2026-12-01T11:27:50+00:00",
+ "at": "2026-12-01T11:30:51+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10244,
+ "rows": 10245,
  "skipped_redeemable_or_no_outcome": 9890,
- "under_min_value": 181,
+ "under_min_value": 182,
  "already_ended": 6,
  "ends_too_late": 47,
  "kept": 120,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will AC Monza win on 2026-08-29?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": []
