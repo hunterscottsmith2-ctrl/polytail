@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T09:27:38+00:00",
+ "at": "2026-12-01T09:30:39+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
  "rows": 10234,
  "skipped_redeemable_or_no_outcome": 9888,
- "under_min_value": 170,
+ "under_min_value": 171,
  "already_ended": 5,
  "ends_too_late": 47,
- "kept": 124,
+ "kept": 123,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
+  "outcome": "Liquid",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-10-19",
   "redeemable": true
  },
  "leans_not_alerts": []
