@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T05:09:45+00:00",
+ "at": "2026-12-01T05:12:44+00:00",
  "wallets_watched": 51,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 40,
- "rows": 9977,
- "skipped_redeemable_or_no_outcome": 8919,
- "under_min_value": 806,
+ "rows": 9962,
+ "skipped_redeemable_or_no_outcome": 8987,
+ "under_min_value": 765,
  "already_ended": 1,
  "ends_too_late": 16,
- "kept": 235,
+ "kept": 193,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,133 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-25",
+  "end_date": "2026-06-13",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Will XRP reach $3.00 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 244413,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  },
-  {
-   "title": "Will Ethereum reach $2,700 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 102486,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
-  },
-  {
-   "title": "Will Ethereum reach $3,100 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 59816,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
-  },
-  {
-   "title": "Will Ethereum reach $3,500 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 42585,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
-  },
-  {
-   "title": "Will XRP reach $2.80 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 15378,
-   "names": [
-    "033033033",
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  },
-  {
-   "title": "Will XRP reach $2.00 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 11371,
-   "names": [
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "033033033"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  },
-  {
-   "title": "Will Ethereum reach $3,000 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 9629,
-   "names": [
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "033033033"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-ethereum-hit-in-november-2026"
-  },
-  {
-   "title": "Will XRP reach $2.60 in November?",
-   "pick": "No",
-   "price": 1.0,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 6372,
-   "names": [
-    "0xf705fa045201391d9632b7f3cde06a5e24453ca7",
-    "033033033"
-   ],
-   "game_start": null,
-   "end_date": "2026-12-01",
-   "event_slug": "what-price-will-xrp-hit-in-november-2026"
-  }
- ]
+ "leans_not_alerts": []
 }
