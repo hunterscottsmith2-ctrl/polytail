@@ -1,5 +1,5 @@
 {
- "at": "2026-12-01T08:21:39+00:00",
+ "at": "2026-12-01T08:24:39+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -13,7 +13,7 @@
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "lonmi2511"
    ],
-   "game_start": "2026-12-01T08:30+00:00",
+   "game_start": "2026-12-01T08:25+00:00",
    "end_date": "2026-12-01",
    "event_slug": "cs2-100t-fly-2026-12-01"
   },
@@ -28,7 +28,7 @@
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "lonmi2511"
    ],
-   "game_start": "2026-12-01T08:30+00:00",
+   "game_start": "2026-12-01T08:25+00:00",
    "end_date": "2026-12-01",
    "event_slug": "cs2-100t-fly-2026-12-01"
   }
