@@ -1,15 +1,15 @@
 {
- "at": "2026-12-01T08:24:39+00:00",
+ "at": "2026-12-01T08:27:38+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10230,
+ "rows": 10232,
  "skipped_redeemable_or_no_outcome": 9888,
- "under_min_value": 169,
+ "under_min_value": 170,
  "already_ended": 5,
  "ends_too_late": 47,
- "kept": 121,
+ "kept": 122,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,43 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
-  "outcome_index": 1,
+  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
+  "outcome": "THUNDER dOWNUNDER",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-06-03",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Map Handicap: 100T (-1.5) vs FlyQuest (+1.5)",
-   "pick": "100 Thieves",
-   "price": 0.405,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 29086,
-   "names": [
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-    "lonmi2511"
-   ],
-   "game_start": "2026-12-01T08:25+00:00",
-   "end_date": "2026-12-01",
-   "event_slug": "cs2-100t-fly-2026-12-01"
-  },
-  {
-   "title": "Counter-Strike: 100 Thieves vs FlyQuest - Map 1 Winner",
-   "pick": "100 Thieves",
-   "price": 0.595,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 16542,
-   "names": [
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-    "lonmi2511"
-   ],
-   "game_start": "2026-12-01T08:25+00:00",
-   "end_date": "2026-12-01",
-   "event_slug": "cs2-100t-fly-2026-12-01"
-  }
- ]
+ "leans_not_alerts": []
 }
