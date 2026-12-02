@@ -1,12 +1,12 @@
 {
- "at": "2026-12-02T11:22:56+00:00",
+ "at": "2026-12-02T11:25:56+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10359,
+ "rows": 10360,
  "skipped_redeemable_or_no_outcome": 9946,
- "under_min_value": 217,
+ "under_min_value": 218,
  "already_ended": 5,
  "ends_too_late": 45,
  "kept": 146,
@@ -72,7 +72,7 @@
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "darkumbreon88"
    ],
-   "game_start": "2026-12-02T12:00+00:00",
+   "game_start": "2026-12-02T12:30+00:00",
    "end_date": "2026-12-02",
    "event_slug": "cs2-furia-nip-2026-12-02"
   }
