@@ -1,15 +1,15 @@
 {
- "at": "2026-12-02T12:58:59+00:00",
+ "at": "2026-12-02T13:02:00+00:00",
  "wallets_watched": 59,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
- "rows": 12445,
- "skipped_redeemable_or_no_outcome": 12299,
- "under_min_value": 128,
+ "rows": 12444,
+ "skipped_redeemable_or_no_outcome": 12302,
+ "under_min_value": 125,
  "already_ended": 0,
  "ends_too_late": 6,
- "kept": 12,
+ "kept": 11,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,28 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
-  "outcome_index": 1,
+  "title": "Will England win the 2026 FIFA World Cup?",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-07-20",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Map Handicap: FURIA (-1.5) vs NIP (+1.5)",
-   "pick": "NIP",
-   "price": 0.455,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 14817,
-   "names": [
-    "ax2026",
-    "luckycat888888"
-   ],
-   "game_start": "2026-12-02T13:00+00:00",
-   "end_date": "2026-12-02",
-   "event_slug": "cs2-furia-nip-2026-12-02"
-  }
- ]
+ "leans_not_alerts": []
 }
