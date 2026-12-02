@@ -1,15 +1,15 @@
 {
- "at": "2026-12-02T08:49:56+00:00",
+ "at": "2026-12-02T08:52:55+00:00",
  "wallets_watched": 37,
  "signals": 0,
- "most_wallets_on_one_side": 3,
+ "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10336,
+ "rows": 10337,
  "skipped_redeemable_or_no_outcome": 9941,
- "under_min_value": 206,
+ "under_min_value": 208,
  "already_ended": 5,
  "ends_too_late": 44,
- "kept": 140,
+ "kept": 139,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
+  "title": "Will AC Monza win on 2026-08-29?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -67,7 +67,7 @@
    "price": 0.765,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 88719,
+   "total_value": 88728,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "darkumbreon88"
