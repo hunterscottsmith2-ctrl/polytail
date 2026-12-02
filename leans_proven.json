@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T08:19:45+00:00",
+ "at": "2026-12-02T08:22:44+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -8,7 +8,7 @@
    "price": 0.765,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 88661,
+   "total_value": 88699,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "darkumbreon88"
