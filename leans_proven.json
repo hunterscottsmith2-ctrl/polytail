@@ -1,14 +1,14 @@
 {
- "at": "2026-12-02T08:58:55+00:00",
+ "at": "2026-12-02T09:01:55+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
    "title": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
    "pick": "FURIA",
-   "price": 0.765,
+   "price": 0.775,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 88728,
+   "total_value": 89888,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "darkumbreon88"
