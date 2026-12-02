@@ -1,15 +1,15 @@
 {
- "at": "2026-12-02T10:04:56+00:00",
+ "at": "2026-12-02T10:07:55+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10338,
+ "rows": 10340,
  "skipped_redeemable_or_no_outcome": 9943,
- "under_min_value": 208,
+ "under_min_value": 209,
  "already_ended": 5,
  "ends_too_late": 45,
- "kept": 137,
+ "kept": 138,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
-  "outcome_index": 1,
+  "title": "Lionel Messi: 1+ goals",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": [
