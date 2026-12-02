@@ -1,15 +1,15 @@
 {
- "at": "2026-12-02T07:19:42+00:00",
+ "at": "2026-12-02T07:22:43+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 33,
- "rows": 10330,
+ "rows": 10329,
  "skipped_redeemable_or_no_outcome": 9939,
- "under_min_value": 200,
+ "under_min_value": 201,
  "already_ended": 5,
  "ends_too_late": 44,
- "kept": 142,
+ "kept": 140,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -60,22 +60,5 @@
   "end_date": "2026-08-29",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
-   "pick": "Spirit",
-   "price": 0.865,
-   "wallets": 3,
-   "opposing_wallets": 0,
-   "total_value": 11852,
-   "names": [
-    "darkumbreon88",
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
-    "Woaifacai"
-   ],
-   "game_start": "2026-12-02T07:20+00:00",
-   "end_date": "2026-12-02",
-   "event_slug": "cs2-ts7-ast10-2026-12-02"
-  }
- ]
+ "leans_not_alerts": []
 }
