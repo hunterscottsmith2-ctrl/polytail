@@ -1,15 +1,15 @@
 {
- "at": "2026-12-02T07:13:43+00:00",
+ "at": "2026-12-02T07:16:43+00:00",
  "wallets_watched": 37,
  "signals": 0,
- "most_wallets_on_one_side": 2,
+ "most_wallets_on_one_side": 3,
  "wallets_with_rows": 33,
- "rows": 10324,
+ "rows": 10325,
  "skipped_redeemable_or_no_outcome": 9939,
  "under_min_value": 196,
  "already_ended": 5,
  "ends_too_late": 44,
- "kept": 140,
+ "kept": 141,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,24 +53,25 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
-  "outcome": "THUNDER dOWNUNDER",
+  "title": "Lionel Messi: 1+ goals",
+  "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-03",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
    "pick": "Spirit",
-   "price": 0.825,
-   "wallets": 2,
+   "price": 0.835,
+   "wallets": 3,
    "opposing_wallets": 0,
-   "total_value": 10309,
+   "total_value": 11441,
    "names": [
     "darkumbreon88",
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
+    "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
+    "Woaifacai"
    ],
    "game_start": "2026-12-02T07:20+00:00",
    "end_date": "2026-12-02",
