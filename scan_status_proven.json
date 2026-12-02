@@ -1,5 +1,5 @@
 {
- "at": "2026-12-02T06:55:43+00:00",
+ "at": "2026-12-02T06:58:43+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
+  "title": "Will AC Monza win on 2026-08-29?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -72,7 +72,7 @@
     "darkumbreon88",
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
    ],
-   "game_start": "2026-12-02T07:00+00:00",
+   "game_start": "2026-12-02T07:30+00:00",
    "end_date": "2026-12-02",
    "event_slug": "cs2-ts7-ast10-2026-12-02"
   }
