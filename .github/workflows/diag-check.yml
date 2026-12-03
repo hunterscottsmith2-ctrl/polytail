@@ -1,45 +1,15 @@
-name: DIAG replay Nov 28 to now (one-off, no Telegram, no commits)
+name: DIAG probe (one-off, no Telegram, no commits)
 on:
   push:
     branches: [diag-check-dec3]
 permissions:
   contents: read
 jobs:
-  replay:
+  probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
-    strategy:
-      fail-fast: false
-      matrix:
-        profile: [main, sports, proven, sports_proven, main_old, sports_old]
-    env:
-      BACKFILL_START: "2026-11-28T01:30:00Z"
-      BACKFILL_END: "2026-12-03T18:30:00Z"
-      POLYTAIL_PROFILE: ${{ matrix.profile }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - uses: actions/cache/restore@v4
-        with:
-          path: cache
-          key: polytail-cache-diag-${{ github.run_id }}
-          restore-keys: polytail-cache-
-      - name: Replay
-        run: |
-          case "${{ matrix.profile }}" in *proven) ;; *) export POLYTAIL_WALLETS=none.json ;; esac
-          python backfill.py
-      - name: Grade
-        if: always()
-        run: |
-          f=$(ls signals_backfill*.csv | head -1); echo "file $f"; [ -f "$f" ] || exit 0
-          POLYTAIL_LOG=$f POLYTAIL_FILLS=none.csv SCORECARD_LABEL="DIAG ${{ matrix.profile }}" SCORECARD_TAG=diag_${{ matrix.profile }} python scorecard.py || true
-          cat results/diag_${{ matrix.profile }}.md 2>/dev/null || true
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: diag-${{ matrix.profile }}
-          path: |
-            signals_backfill*.csv
-            results/diag_*
+      - run: python probe.py
