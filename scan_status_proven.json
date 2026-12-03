@@ -1,12 +1,12 @@
 {
- "at": "2026-12-03T10:23:58+00:00",
+ "at": "2026-12-03T10:26:58+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10473,
+ "rows": 10474,
  "skipped_redeemable_or_no_outcome": 10018,
- "under_min_value": 244,
+ "under_min_value": 245,
  "already_ended": 5,
  "ends_too_late": 46,
  "kept": 160,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
-  "outcome": "THUNDER dOWNUNDER",
+  "title": "Lionel Messi: 1+ goals",
+  "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-03",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": []
