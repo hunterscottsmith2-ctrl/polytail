@@ -1,15 +1,15 @@
 {
- "at": "2026-12-03T00:26:31+00:00",
+ "at": "2026-12-03T00:29:31+00:00",
  "wallets_watched": 59,
  "signals": 0,
- "most_wallets_on_one_side": 1,
+ "most_wallets_on_one_side": 2,
  "wallets_with_rows": 53,
- "rows": 12482,
+ "rows": 12484,
  "skipped_redeemable_or_no_outcome": 12280,
  "under_min_value": 177,
  "already_ended": 1,
  "ends_too_late": 7,
- "kept": 17,
+ "kept": 19,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -60,5 +60,21 @@
   "end_date": "2026-08-29",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Will Gr\u00eamio FBPA win on 2026-12-02?",
+   "pick": "No",
+   "price": 0.475,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 20732,
+   "names": [
+    "GetsOnBase",
+    "DelidelaDele"
+   ],
+   "game_start": "2026-12-03T00:30+00:00",
+   "end_date": "2026-12-03",
+   "event_slug": "bra-gre-mir-2026-12-02"
+  }
+ ]
 }
