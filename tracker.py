@@ -120,6 +120,10 @@ def all_time_pnl(wallet, cfg):
     """A wallet's all-time profit from the leaderboard, or None if it can't be confirmed."""
     rows = get_json("/v2/leaderboard", {"category": cfg["CATEGORY"], "time_period": "all",
                                         "sort_by": "PNL", "user": wallet, "limit": 1}) or []
+    # A single-wallet lookup returns one record, not a list (Dec 3 fix: this used to
+    # drop ~half the pool as "unconfirmed").
+    if isinstance(rows, dict):
+        rows = [rows]
     for row in rows if isinstance(rows, list) else []:
         if (row.get("user_id") or "").lower() == wallet:
             return num(row.get("pnl"))

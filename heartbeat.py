@@ -18,13 +18,14 @@ STALE_SCAN_MIN = 20       # the live loop scans every 3 min; 20+ min quiet means
 LIST_WARN_DAYS = 14       # lists stop being used at 21 days
 LIST_MAX_DAYS = 21
 
-TESTS = [  # label, scan status file, signals log
-    ("✅ PROVEN", "scan_status_proven.json", "signals_proven.csv"),
-    ("✅🏈 SPORTS PROVEN", "scan_status_sports_proven.json", "signals_sports_proven.csv"),
-    ("💰 PROFIT FLOOR", "scan_status.json", "signals_log.csv"),
-    ("💰🏈 SPORTS PROFIT FLOOR", "scan_status_sports.json", "signals_sports.csv"),
-    ("🎯 EARLY (silent)", None, "signals_early.csv"),
+TESTS = [  # label, scan status file, signals log, warn after this many hours with no alert
+    ("✅ PROVEN", "scan_status_proven.json", "signals_proven.csv", 7 * 24),        # rare by design
+    ("✅🏈 SPORTS PROVEN", "scan_status_sports_proven.json", "signals_sports_proven.csv", 7 * 24),
+    ("💰 PROFIT FLOOR", "scan_status.json", "signals_log.csv", 48),
+    ("💰🏈 SPORTS PROFIT FLOOR", "scan_status_sports.json", "signals_sports.csv", 48),
+    ("🎯 EARLY (silent)", None, "signals_early.csv", None),
 ]
+RULES_START = "2026-11-28T01:30:00+00:00"   # "no alerts" counts from here if a test never alerted
 LISTS = [  # label, file
     ("✅ PROVEN list", "wallets_proven.json"),
     ("✅🏈 SPORTS PROVEN list", "wallets_sports_proven.json"),
@@ -49,11 +50,25 @@ def alerts_last_day(path, now):
         return 0
 
 
+def last_alert(path):
+    try:
+        with open(path) as f:
+            times = [ts(r.get("alerted_at", "")) for r in csv.DictReader(f)]
+        times = [t for t in times if t]
+        return max(times) if times else None
+    except FileNotFoundError:
+        return None
+
+
 def main():
     now = time.time()
     problems, lines = [], []
-    for label, status_file, log_file in TESTS:
+    for label, status_file, log_file, quiet_hours in TESTS:
         n = alerts_last_day(log_file, now)
+        if quiet_hours:
+            last = max(last_alert(log_file) or 0, ts(RULES_START))
+            if now - last > quiet_hours * 3600:
+                problems.append(f"⚠️ {label}: no alerts in {(now - last) / 3600:.0f}h — check filters")
         if status_file is None:
             lines.append(f"{label}: {n} logged in 24h")
             continue
