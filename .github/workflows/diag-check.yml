@@ -19,9 +19,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
+        with:
+          python-version: "3.12"
       - uses: actions/cache/restore@v4
-        with: { path: cache, key: polytail-cache-diag-${{ github.run_id }}, restore-keys: polytail-cache- }
+        with:
+          path: cache
+          key: polytail-cache-diag-${{ github.run_id }}
+          restore-keys: polytail-cache-
       - name: Replay
         run: |
           case "${{ matrix.profile }}" in *proven) ;; *) export POLYTAIL_WALLETS=none.json ;; esac
@@ -34,4 +38,8 @@ jobs:
           cat results/diag_${{ matrix.profile }}.md 2>/dev/null || true
       - uses: actions/upload-artifact@v4
         if: always()
-        with: { name: diag-${{ matrix.profile }}, path: "signals_backfill*.csv\nresults/diag_*" }
+        with:
+          name: diag-${{ matrix.profile }}
+          path: |
+            signals_backfill*.csv
+            results/diag_*
