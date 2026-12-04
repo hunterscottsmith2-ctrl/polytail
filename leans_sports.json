@@ -1,21 +1,5 @@
 {
- "at": "2026-12-04T00:57:02+00:00",
+ "at": "2026-12-04T01:00:45+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": [
-  {
-   "title": "Sabres vs. Flames",
-   "pick": "Flames",
-   "price": 0.415,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 83059,
-   "names": [
-    "justwins",
-    "hi774c"
-   ],
-   "game_start": "2026-12-04T01:00+00:00",
-   "end_date": "2026-12-04",
-   "event_slug": "nhl-buf-cal-2026-12-03"
-  }
- ]
+ "leans": []
 }
