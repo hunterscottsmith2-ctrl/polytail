@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T08:54:35+00:00",
+ "at": "2026-12-04T08:57:35+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
  "rows": 10562,
  "skipped_redeemable_or_no_outcome": 10078,
- "under_min_value": 244,
+ "under_min_value": 245,
  "already_ended": 5,
  "ends_too_late": 47,
- "kept": 188,
+ "kept": 187,
  "wallets_needing_extra_pages": 5,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -67,12 +67,12 @@
    "price": 0.595,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 9640,
+   "total_value": 9654,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "lonmi2511"
    ],
-   "game_start": "2026-12-04T09:00+00:00",
+   "game_start": "2026-12-04T10:00+00:00",
    "end_date": "2026-12-04",
    "event_slug": "cs2-ast10-bb8-2026-12-04"
   }
