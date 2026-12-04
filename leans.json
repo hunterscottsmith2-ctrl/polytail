@@ -1,5 +1,21 @@
 {
- "at": "2026-12-04T16:09:57+00:00",
+ "at": "2026-12-04T16:12:58+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Counter-Strike: FUT Esports vs Spirit (BO3) - PGL Major Singapore Stage 3",
+   "pick": "FUT Esports",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 34822,
+   "names": [
+    "lonmi2511",
+    "8DDD"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-04",
+   "event_slug": "cs2-fut-ts7-2026-12-03"
+  }
+ ]
 }
