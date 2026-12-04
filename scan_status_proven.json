@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T17:54:48+00:00",
+ "at": "2026-12-04T17:57:48+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10587,
- "skipped_redeemable_or_no_outcome": 10106,
- "under_min_value": 255,
+ "rows": 10585,
+ "skipped_redeemable_or_no_outcome": 10107,
+ "under_min_value": 252,
  "already_ended": 5,
  "ends_too_late": 48,
  "kept": 173,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Will France win on 2026-06-16?",
+  "outcome": "No",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-06-16",
   "redeemable": true
  },
  "leans_not_alerts": []
