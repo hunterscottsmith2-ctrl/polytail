@@ -1,5 +1,5 @@
 {
- "at": "2026-12-04T19:37:14+00:00",
+ "at": "2026-12-04T19:40:14+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -7,8 +7,8 @@
    "pick": "No",
    "price": 0.505,
    "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 106876,
+   "opposing_wallets": 1,
+   "total_value": 173451,
    "names": [
     "juice-fruit",
     "ax2026"
