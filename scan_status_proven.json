@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T23:49:03+00:00",
+ "at": "2026-12-04T23:52:03+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10609,
+ "rows": 10610,
  "skipped_redeemable_or_no_outcome": 10144,
- "under_min_value": 230,
+ "under_min_value": 231,
  "already_ended": 5,
  "ends_too_late": 51,
  "kept": 179,
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
-  "outcome": "Yes",
+  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
+  "outcome": "THUNDER dOWNUNDER",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-06-03",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Map Handicap: VIT (-1.5) vs NIP (+1.5)",
+   "pick": "Vitality",
+   "price": 0.51,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 11838,
+   "names": [
+    "lonmi2511",
+    "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
+   ],
+   "game_start": "2026-12-05T06:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "cs2-nip-vit-2026-12-05"
+  }
+ ]
 }
