@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T06:54:51+00:00",
+ "at": "2026-12-04T06:57:51+00:00",
  "wallets_watched": 92,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 75,
- "rows": 21063,
- "skipped_redeemable_or_no_outcome": 20721,
- "under_min_value": 319,
+ "rows": 21064,
+ "skipped_redeemable_or_no_outcome": 20720,
+ "under_min_value": 321,
  "already_ended": 0,
  "ends_too_late": 11,
  "kept": 12,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will United States vs. Paraguay end in a draw?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-13",
+  "end_date": "2026-06-25",
   "redeemable": true
  },
  "leans_not_alerts": []
