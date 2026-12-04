@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T19:31:14+00:00",
+ "at": "2026-12-04T19:34:15+00:00",
  "wallets_watched": 91,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 75,
- "rows": 20295,
+ "rows": 20298,
  "skipped_redeemable_or_no_outcome": 19879,
- "under_min_value": 378,
+ "under_min_value": 381,
  "already_ended": 0,
  "ends_too_late": 11,
  "kept": 27,
@@ -67,7 +67,7 @@
    "price": 0.505,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 104973,
+   "total_value": 105836,
    "names": [
     "juice-fruit",
     "ax2026"
