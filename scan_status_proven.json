@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T16:15:48+00:00",
+ "at": "2026-12-04T16:18:49+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10600,
+ "rows": 10601,
  "skipped_redeemable_or_no_outcome": 10104,
- "under_min_value": 257,
+ "under_min_value": 258,
  "already_ended": 5,
  "ends_too_late": 48,
  "kept": 186,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
+  "title": "Will AC Monza win on 2026-08-29?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": []
