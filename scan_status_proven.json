@@ -1,12 +1,12 @@
 {
- "at": "2026-12-04T09:36:34+00:00",
+ "at": "2026-12-04T09:39:35+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
  "rows": 10571,
- "skipped_redeemable_or_no_outcome": 10079,
- "under_min_value": 250,
+ "skipped_redeemable_or_no_outcome": 10080,
+ "under_min_value": 249,
  "already_ended": 5,
  "ends_too_late": 47,
  "kept": 190,
@@ -67,7 +67,7 @@
    "price": 0.595,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 10268,
+   "total_value": 10584,
    "names": [
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F",
     "lonmi2511"
