@@ -1,5 +1,21 @@
 {
- "at": "2026-12-04T19:16:14+00:00",
+ "at": "2026-12-04T19:19:14+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Will AS Roma win on 2026-12-04?",
+   "pick": "No",
+   "price": 0.505,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 89123,
+   "names": [
+    "juice-fruit",
+    "ax2026"
+   ],
+   "game_start": "2026-12-04T19:45+00:00",
+   "end_date": "2026-12-04",
+   "event_slug": "sea-bol-rom-2026-12-04"
+  }
+ ]
 }
