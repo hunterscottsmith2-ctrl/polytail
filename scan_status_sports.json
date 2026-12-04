@@ -1,15 +1,15 @@
 {
- "at": "2026-12-04T00:51:06+00:00",
+ "at": "2026-12-04T00:54:01+00:00",
  "wallets_watched": 92,
  "signals": 0,
- "most_wallets_on_one_side": 1,
+ "most_wallets_on_one_side": 2,
  "wallets_with_rows": 74,
- "rows": 21058,
- "skipped_redeemable_or_no_outcome": 20635,
- "under_min_value": 394,
+ "rows": 21060,
+ "skipped_redeemable_or_no_outcome": 20634,
+ "under_min_value": 396,
  "already_ended": 0,
  "ends_too_late": 11,
- "kept": 18,
+ "kept": 19,
  "wallets_needing_extra_pages": 11,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-25",
+  "end_date": "2026-06-13",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Sabres vs. Flames",
+   "pick": "Flames",
+   "price": 0.415,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 83059,
+   "names": [
+    "justwins",
+    "hi774c"
+   ],
+   "game_start": "2026-12-04T01:00+00:00",
+   "end_date": "2026-12-04",
+   "event_slug": "nhl-buf-cal-2026-12-03"
+  }
+ ]
 }
