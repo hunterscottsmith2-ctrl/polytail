@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T23:17:25+00:00",
+ "at": "2026-12-05T23:20:26+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
  "rows": 23844,
- "skipped_redeemable_or_no_outcome": 23377,
- "under_min_value": 423,
+ "skipped_redeemable_or_no_outcome": 23380,
+ "under_min_value": 420,
  "already_ended": 0,
  "ends_too_late": 14,
  "kept": 30,
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-13",
+  "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
-   "price": 0.145,
+   "price": 0.155,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 27784,
+   "total_value": 29700,
    "names": [
     "Mikal25",
     "ax2026"

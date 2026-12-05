@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T23:17:17+00:00",
+ "at": "2026-12-05T23:20:18+00:00",
  "wallets_watched": 82,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 70,
  "rows": 21298,
- "skipped_redeemable_or_no_outcome": 17200,
- "under_min_value": 3763,
+ "skipped_redeemable_or_no_outcome": 17201,
+ "under_min_value": 3762,
  "already_ended": 5,
  "ends_too_late": 36,
  "kept": 294,
@@ -64,10 +64,10 @@
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
-   "price": 0.145,
+   "price": 0.155,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 27784,
+   "total_value": 29700,
    "names": [
     "Mikal25",
     "ax2026"
