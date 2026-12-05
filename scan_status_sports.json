@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T14:38:00+00:00",
+ "at": "2026-12-05T14:41:01+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 85,
- "rows": 23865,
- "skipped_redeemable_or_no_outcome": 23224,
- "under_min_value": 570,
+ "rows": 23868,
+ "skipped_redeemable_or_no_outcome": 23222,
+ "under_min_value": 573,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 57,
+ "kept": 59,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-07-12",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
@@ -78,6 +78,21 @@
    "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "pick": "Yes",
+   "price": 0.585,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 589757,
+   "names": [
+    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+    "Kyn008"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
+  {
    "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
    "pick": "Yaroslav Amosov",
    "price": 0.435,
@@ -91,6 +106,21 @@
    "game_start": "2026-12-05T15:00+00:00",
    "end_date": "2026-12-06",
    "event_slug": "ufc-yar-ian1-2026-12-05"
+  },
+  {
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "pick": "No",
+   "price": 0.745,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 89603,
+   "names": [
+    "hi774c",
+    "Kyn008"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
