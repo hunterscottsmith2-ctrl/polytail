@@ -1,5 +1,54 @@
 {
- "at": "2026-12-05T16:02:03+00:00",
+ "at": "2026-12-05T16:05:03+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "pick": "Yes",
+   "price": 0.595,
+   "wallets": 4,
+   "opposing_wallets": 1,
+   "total_value": 764242,
+   "names": [
+    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+    "Kyn008",
+    "tian888",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T16:35+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
+  {
+   "title": "Will Coventry City FC win on 2026-12-05?",
+   "pick": "No",
+   "price": 0.815,
+   "wallets": 3,
+   "opposing_wallets": 0,
+   "total_value": 44790,
+   "names": [
+    "hi774c",
+    "darkumbreon88",
+    "forecastication4"
+   ],
+   "game_start": "2026-12-05T16:35+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
+  {
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "pick": "No",
+   "price": 0.785,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 338145,
+   "names": [
+    "Kyn008",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T16:35+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  }
+ ]
 }
