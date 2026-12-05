@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T00:07:14+00:00",
+ "at": "2026-12-05T00:10:14+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -64,10 +64,10 @@
   {
    "title": "Map Handicap: VIT (-1.5) vs NIP (+1.5)",
    "pick": "Vitality",
-   "price": 0.515,
+   "price": 0.51,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 11954,
+   "total_value": 11838,
    "names": [
     "lonmi2511",
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
