@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T03:52:30+00:00",
+ "at": "2026-12-05T03:55:30+00:00",
  "wallets_watched": 88,
  "signals": 0,
  "most_wallets_on_one_side": 1,
  "wallets_with_rows": 72,
- "rows": 20278,
+ "rows": 20279,
  "skipped_redeemable_or_no_outcome": 19897,
  "under_min_value": 349,
  "already_ended": 0,
  "ends_too_late": 11,
- "kept": 21,
+ "kept": 22,
  "wallets_needing_extra_pages": 10,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will United States vs. Paraguay end in a draw?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-13",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": []
