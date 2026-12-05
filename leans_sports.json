@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T10:40:49+00:00",
+ "at": "2026-12-05T10:43:49+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -8,7 +8,7 @@
    "price": 0.425,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 183364,
+   "total_value": 183437,
    "names": [
     "AML",
     "VirIntrepidus"
