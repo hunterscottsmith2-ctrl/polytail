@@ -1,22 +1,7 @@
 {
- "at": "2026-12-05T19:29:23+00:00",
+ "at": "2026-12-05T19:32:22+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
-  {
-   "title": "Will FC Barcelona win on 2026-12-05?",
-   "pick": "No",
-   "price": 0.175,
-   "wallets": 2,
-   "opposing_wallets": 1,
-   "total_value": 29620,
-   "names": [
-    "bomber",
-    "TheOpportunist"
-   ],
-   "game_start": "2026-12-05T20:00+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "lal-bar-cel-2026-12-05"
-  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
