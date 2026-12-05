@@ -1,11 +1,11 @@
 {
- "at": "2026-12-05T20:26:21+00:00",
+ "at": "2026-12-05T20:29:20+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 84,
- "rows": 23895,
- "skipped_redeemable_or_no_outcome": 23322,
+ "rows": 23896,
+ "skipped_redeemable_or_no_outcome": 23323,
  "under_min_value": 504,
  "already_ended": 0,
  "ends_too_late": 14,
@@ -67,7 +67,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 22543,
+   "total_value": 27135,
    "names": [
     "Mikal25",
     "ax2026"
