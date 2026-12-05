@@ -1,5 +1,21 @@
 {
- "at": "2026-12-05T16:46:54+00:00",
+ "at": "2026-12-05T16:49:53+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+   "pick": "Aurora Gaming",
+   "price": 1.0,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 70938,
+   "names": [
+    "lllllllIlll",
+    "lonmi2511"
+   ],
+   "game_start": null,
+   "end_date": "2026-12-05",
+   "event_slug": "cs2-aur1-fal2-2026-12-05"
+  }
+ ]
 }
