@@ -1,14 +1,30 @@
 {
- "at": "2026-12-05T13:50:00+00:00",
+ "at": "2026-12-05T13:53:01+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
+  {
+   "title": "Will Coventry City FC win on 2026-12-05?",
+   "pick": "No",
+   "price": 0.815,
+   "wallets": 3,
+   "opposing_wallets": 0,
+   "total_value": 44790,
+   "names": [
+    "hi774c",
+    "darkumbreon88",
+    "forecastication4"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
   {
    "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
    "pick": "Yaroslav Amosov",
    "price": 0.425,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 191748,
+   "total_value": 191757,
    "names": [
     "AML",
     "VirIntrepidus"
