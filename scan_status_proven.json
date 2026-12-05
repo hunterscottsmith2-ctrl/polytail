@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T11:19:27+00:00",
+ "at": "2026-12-05T11:22:27+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7779,
+ "rows": 7784,
  "skipped_redeemable_or_no_outcome": 7387,
- "under_min_value": 203,
+ "under_min_value": 207,
  "already_ended": 1,
  "ends_too_late": 20,
- "kept": 168,
+ "kept": 169,
  "wallets_needing_extra_pages": 4,
  "wallets_over_3000_rows": 0,
  "sample_keys": [
@@ -53,14 +53,29 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": [
+  {
+   "title": "Will Chelsea FC win on 2026-12-05?",
+   "pick": "No",
+   "price": 0.735,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 353647,
+   "names": [
+    "juice-fruit",
+    "dergooner"
+   ],
+   "game_start": "2026-12-05T12:30+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-che-liv-2026-12-05"
+  },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
    "pick": "Gabriel Santos",
