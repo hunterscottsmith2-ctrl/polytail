@@ -1,14 +1,14 @@
 {
- "at": "2026-12-05T14:43:44+00:00",
+ "at": "2026-12-05T14:46:44+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
    "title": "Will Manchester United FC win on 2026-12-05?",
    "pick": "Yes",
-   "price": 0.575,
+   "price": 0.565,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 532414,
+   "total_value": 526135,
    "names": [
     "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
     "tian888"
