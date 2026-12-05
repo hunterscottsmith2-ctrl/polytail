@@ -1,5 +1,5 @@
 {
- "generated_at": 1795857607.0993083,
+ "generated_at": 1796463287.846995,
  "beat_pool_in_backtest": false,
  "proven_beat_pool_in_backtest": false,
  "proven_best_setting": null,
@@ -8,7 +8,7 @@
   {
    "wallet": "0xb45a797faa52b0fd8adc56d30382022b7b12192c",
    "name": "bcda",
-   "pnl": -1262250,
+   "pnl": -537669,
    "proven": false,
    "clv_avg_cents": 2.61,
    "clv_beat_rate": 0.879,
@@ -16,24 +16,44 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
-   "name": "justwins",
-   "pnl": 433718,
+   "wallet": "0x2c866881290c2197960f06448d3a236d9f20d939",
+   "name": "ropetard",
+   "pnl": 187173,
    "proven": true,
-   "clv_avg_cents": 1.35,
-   "clv_beat_rate": 0.81,
+   "clv_avg_cents": 4.18,
+   "clv_beat_rate": 0.86,
    "clv_bets": 100,
-   "hedge_rate": 0.0
+   "hedge_rate": 0.243
+  },
+  {
+   "wallet": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+   "name": "Moneyloverman",
+   "pnl": 115001,
+   "proven": true,
+   "clv_avg_cents": 5.61,
+   "clv_beat_rate": 0.837,
+   "clv_bets": 49,
+   "hedge_rate": 0.158
   },
   {
    "wallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
    "name": "Kch-Temp",
-   "pnl": 1879942,
+   "pnl": 1754386,
    "proven": true,
-   "clv_avg_cents": 1.24,
-   "clv_beat_rate": 0.8,
+   "clv_avg_cents": 1.21,
+   "clv_beat_rate": 0.79,
    "clv_bets": 100,
    "hedge_rate": 0.016
+  },
+  {
+   "wallet": "0xa2cced8bfae7d645f7f437fb76becf2fcbb70cbc",
+   "name": "justwins",
+   "pnl": 156324,
+   "proven": true,
+   "clv_avg_cents": 1.11,
+   "clv_beat_rate": 0.72,
+   "clv_bets": 100,
+   "hedge_rate": 0.0
   },
   {
    "wallet": "0xc1da9728491b4d25480a771bbf932dbeddc5fefa",
@@ -56,64 +76,54 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
-   "name": "ax2026",
-   "pnl": 248433,
-   "proven": true,
-   "clv_avg_cents": 2.63,
-   "clv_beat_rate": 0.68,
+   "wallet": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
+   "name": "chubbytoro",
+   "pnl": -178054,
+   "proven": false,
+   "clv_avg_cents": 1.22,
+   "clv_beat_rate": 0.74,
    "clv_bets": 100,
    "hedge_rate": 0.001
   },
   {
-   "wallet": "0xe4a57385a34b0b32fd86be72efd25cda41003cad",
-   "name": "chubbytoro",
-   "pnl": -172727,
+   "wallet": "0xb2d2d1ad3bf842a778efb4169a0ae5d1b2353910",
+   "name": "Lifechangers",
+   "pnl": -312483,
    "proven": false,
-   "clv_avg_cents": 1.08,
-   "clv_beat_rate": 0.67,
+   "clv_avg_cents": 2.11,
+   "clv_beat_rate": 0.96,
    "clv_bets": 100,
-   "hedge_rate": 0.001
+   "hedge_rate": 0.078
   },
   {
    "wallet": "0x285faa3e3d1465cf3ff1bff1e1d14891f5b8495f",
    "name": "yabanci",
-   "pnl": 378516,
+   "pnl": 298776,
    "proven": true,
-   "clv_avg_cents": 3.77,
-   "clv_beat_rate": 0.54,
+   "clv_avg_cents": 3.79,
+   "clv_beat_rate": 0.56,
    "clv_bets": 100,
-   "hedge_rate": 0.037
+   "hedge_rate": 0.045
   },
   {
-   "wallet": "0xf4c95b636c71243531dfc82a97565a94c106f88c",
-   "name": "milkteaboba",
-   "pnl": -497307,
-   "proven": false,
-   "clv_avg_cents": 2.82,
-   "clv_beat_rate": 0.72,
-   "clv_bets": 100,
-   "hedge_rate": 0.003
+   "wallet": "0x37c1874a60d348903594a96703e0507c518fc53a",
+   "name": "CemeterySun",
+   "pnl": 1790641,
+   "proven": true,
+   "clv_avg_cents": 1.58,
+   "clv_beat_rate": 0.662,
+   "clv_bets": 80,
+   "hedge_rate": 0.178
   },
   {
    "wallet": "0xd6a3f0ec6c4a8ad680d580610c82ca57ff139489",
    "name": "knedloveprovelo",
-   "pnl": 93078,
+   "pnl": 31914,
    "proven": true,
-   "clv_avg_cents": 5.8,
-   "clv_beat_rate": 0.643,
-   "clv_bets": 42,
-   "hedge_rate": 0.05
-  },
-  {
-   "wallet": "0xddb993dbaee76440dbb42408a1925e38b7aaedcd",
-   "name": "RollAwayTheDew",
-   "pnl": 50198,
-   "proven": true,
-   "clv_avg_cents": 1.91,
-   "clv_beat_rate": 0.67,
-   "clv_bets": 100,
-   "hedge_rate": 0.183
+   "clv_avg_cents": 8.23,
+   "clv_beat_rate": 0.655,
+   "clv_bets": 29,
+   "hedge_rate": 0.179
   }
  ]
 }

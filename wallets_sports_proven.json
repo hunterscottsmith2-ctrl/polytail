@@ -1,5 +1,5 @@
 {
- "generated_at": 1795857607.0993083,
+ "generated_at": 1796463287.846995,
  "source": "backtest proven winners (sports)",
  "wallets": [
   {
@@ -61,18 +61,34 @@
   {
    "wallet": "0x36a3f17401e395ef4cb1b7f42bcdb8ab8e15fafb",
    "name": "gfjoigfsjoigsjoi",
-   "pnl": 2858882,
-   "roi": 0.2237,
-   "markets": 22,
+   "pnl": 2954293,
+   "roi": 0.2357,
+   "markets": 18,
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x492442eab586f242b53bda933fd5de859c8a3782",
-   "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
-   "pnl": 2760804,
-   "roi": 0.0711,
-   "markets": 384,
+   "wallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
+   "name": "beachboy4",
+   "pnl": 2416478,
+   "roi": 0.1402,
+   "markets": 62,
+   "hedge_rate": 0.012
+  },
+  {
+   "wallet": "0x26437896ed9dfeb2f69765edcafe8fdceaab39ae",
+   "name": "Latina",
+   "pnl": 2362915,
+   "roi": 0.1038,
+   "markets": 101,
    "hedge_rate": 0.0
+  },
+  {
+   "wallet": "0x0259b2054f046fe0ee8f3e075fdb85fc3ba9769e",
+   "name": "fantasy7788",
+   "pnl": 2232415,
+   "roi": 0.0924,
+   "markets": 465,
+   "hedge_rate": 0.023
   },
   {
    "wallet": "0xb61b2079b95f6b7476fd3203e0274ffb93308a06",
@@ -83,14 +99,6 @@
    "hedge_rate": 0.015
   },
   {
-   "wallet": "0x26437896ed9dfeb2f69765edcafe8fdceaab39ae",
-   "name": "Latina",
-   "pnl": 2168007,
-   "roi": 0.0945,
-   "markets": 103,
-   "hedge_rate": 0.0
-  },
-  {
    "wallet": "0x095fbca2e0eaf0c9841005135427e1e0117190b2",
    "name": "muchobliged",
    "pnl": 2154173,
@@ -99,12 +107,12 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
-   "name": "Kch-Temp",
-   "pnl": 1879942,
-   "roi": 0.0638,
-   "markets": 554,
-   "hedge_rate": 0.016
+   "wallet": "0xee00ba338c59557141789b127927a55f5cc5cea1",
+   "name": "S-Works",
+   "pnl": 2082054,
+   "roi": 0.0507,
+   "markets": 676,
+   "hedge_rate": 0.05
   },
   {
    "wallet": "0x97cb27132b9dd66a2ef49390893cbeb26c3fe4d0",
@@ -115,20 +123,20 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0xc2e7800b5af46e6093872b177b7a5e7f0563be51",
-   "name": "beachboy4",
-   "pnl": 1832536,
-   "roi": 0.0846,
-   "markets": 78,
-   "hedge_rate": 0.009
+   "wallet": "0x37c1874a60d348903594a96703e0507c518fc53a",
+   "name": "CemeterySun",
+   "pnl": 1790641,
+   "roi": 0.1204,
+   "markets": 1230,
+   "hedge_rate": 0.178
   },
   {
-   "wallet": "0xea2b4224411e723499a803ce3f4758779fb31fc6",
-   "name": "frankfrankfrank",
-   "pnl": 1795545,
-   "roi": 0.1887,
-   "markets": 467,
-   "hedge_rate": 0.059
+   "wallet": "0x924379a79c64b77ad5816ad362122a5f6228658e",
+   "name": "Kch-Temp",
+   "pnl": 1754386,
+   "roi": 0.0591,
+   "markets": 556,
+   "hedge_rate": 0.016
   },
   {
    "wallet": "0xf5fabdcdc6eb6d9765a228824f16cca9c91f62df",
@@ -147,20 +155,12 @@
    "hedge_rate": 0.108
   },
   {
-   "wallet": "0xf28e42d20e4826f2b10a24bc952001697947cab2",
-   "name": "ethanaz",
-   "pnl": 1660445,
-   "roi": 0.0783,
-   "markets": 1085,
-   "hedge_rate": 0.232
-  },
-  {
-   "wallet": "0xa71093cafc0c099b4ccab24c3cb8018d817923c4",
-   "name": "Talvez10",
-   "pnl": 1657051,
-   "roi": 0.0564,
-   "markets": 1297,
-   "hedge_rate": 0.012
+   "wallet": "0x492442eab586f242b53bda933fd5de859c8a3782",
+   "name": "0x492442EaB586F242B53bDa933fD5dE859c8A3782-1766317541188",
+   "pnl": 1688366,
+   "roi": 0.0547,
+   "markets": 324,
+   "hedge_rate": 0.0
   },
   {
    "wallet": "0x14c7111afa871fb215339f365043d7b2837b9ccf",
@@ -187,12 +187,36 @@
    "hedge_rate": 0.006
   },
   {
+   "wallet": "0xea2b4224411e723499a803ce3f4758779fb31fc6",
+   "name": "frankfrankfrank",
+   "pnl": 1626926,
+   "roi": 0.1854,
+   "markets": 433,
+   "hedge_rate": 0.059
+  },
+  {
+   "wallet": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
+   "name": "juice-fruit",
+   "pnl": 1549194,
+   "roi": 0.148,
+   "markets": 127,
+   "hedge_rate": 0.0
+  },
+  {
    "wallet": "0xc1da9728491b4d25480a771bbf932dbeddc5fefa",
    "name": "vanjie",
    "pnl": 1512481,
    "roi": 0.3982,
    "markets": 41,
    "hedge_rate": 0.0
+  },
+  {
+   "wallet": "0xf28e42d20e4826f2b10a24bc952001697947cab2",
+   "name": "ethanaz",
+   "pnl": 1505684,
+   "roi": 0.0709,
+   "markets": 1070,
+   "hedge_rate": 0.232
   },
   {
    "wallet": "0x4761ecf3578e388a9b16c43f874efe32ee855ae8",
@@ -203,12 +227,20 @@
    "hedge_rate": 0.126
   },
   {
-   "wallet": "0x5fdd66ffd0325d4e8d1d86fbec50caa31770a747",
-   "name": "juice-fruit",
-   "pnl": 1357197,
-   "roi": 0.1321,
-   "markets": 126,
-   "hedge_rate": 0.0
+   "wallet": "0xa71093cafc0c099b4ccab24c3cb8018d817923c4",
+   "name": "Talvez10",
+   "pnl": 1403582,
+   "roi": 0.0515,
+   "markets": 1216,
+   "hedge_rate": 0.006
+  },
+  {
+   "wallet": "0x57cd939930fd119067ca9dc42b22b3e15708a0fb",
+   "name": "Supah9ga",
+   "pnl": 1357183,
+   "roi": 0.3426,
+   "markets": 140,
+   "hedge_rate": 0.029
   },
   {
    "wallet": "0xc6a63ad5a788a576d4acc9911c50fef9fde49458",
@@ -219,14 +251,6 @@
    "hedge_rate": 0.092
   },
   {
-   "wallet": "0x8cb4ca5af7d9361322340bb307a828d288c91057",
-   "name": "0x8cb4ca5af7d9361322340bb307a828d288c91057",
-   "pnl": 1326170,
-   "roi": 0.1839,
-   "markets": 21,
-   "hedge_rate": 0.0
-  },
-  {
    "wallet": "0x81da605d7dac06478367ed1bae0593b7791ca109",
    "name": "gardenshed",
    "pnl": 1281975,
@@ -235,20 +259,12 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x9b89ef1f344d3e17b37ccdff3bccf62d04f04244",
-   "name": "Woaifacai",
-   "pnl": 1137961,
-   "roi": 0.0646,
-   "markets": 541,
-   "hedge_rate": 0.052
-  },
-  {
-   "wallet": "0x57cd939930fd119067ca9dc42b22b3e15708a0fb",
-   "name": "Supah9ga",
-   "pnl": 1111634,
-   "roi": 0.2546,
-   "markets": 159,
-   "hedge_rate": 0.026
+   "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
+   "name": "GetsOnBase",
+   "pnl": 1195740,
+   "roi": 0.6777,
+   "markets": 47,
+   "hedge_rate": 0.0
   },
   {
    "wallet": "0x3a6a2e7a7707c720219228eb8efa7398bc0e458e",
@@ -261,74 +277,58 @@
   {
    "wallet": "0x38337de21ff0bb0a11a40761507d51e318d633d1",
    "name": "SineNooneEI",
-   "pnl": 985079,
-   "roi": 0.0726,
-   "markets": 1475,
-   "hedge_rate": 0.016
-  },
-  {
-   "wallet": "0x018d6c652ca2f1d428a1186faafcf03b537eac8a",
-   "name": "GetsOnBase",
-   "pnl": 897344,
-   "roi": 0.6803,
-   "markets": 33,
-   "hedge_rate": 0.0
-  },
-  {
-   "wallet": "0x5e6e2c3f06686f2607b86c90e35f536e81a1be00",
-   "name": "shekelmeister",
-   "pnl": 772376,
-   "roi": 0.0609,
-   "markets": 1046,
-   "hedge_rate": 0.036
+   "pnl": 931804,
+   "roi": 0.0702,
+   "markets": 1425,
+   "hedge_rate": 0.015
   },
   {
    "wallet": "0x6e82b93eb57b01a63027bd0c6d2f3f04934a752c",
    "name": "0x6e82b93eb57b01a63027bd0c6d2f3f04934a752c",
-   "pnl": 587392,
-   "roi": 0.7217,
-   "markets": 46,
-   "hedge_rate": 0.038
+   "pnl": 643825,
+   "roi": 0.8499,
+   "markets": 43,
+   "hedge_rate": 0.04
   },
   {
-   "wallet": "0x2b3ff45c91540e46fae1e0c72f61f4b049453446",
-   "name": "Mentallyillgambld",
-   "pnl": 567747,
-   "roi": 0.154,
-   "markets": 22,
-   "hedge_rate": 0.0
-  },
-  {
-   "wallet": "0x5815db9fdf0e0ffdc1d1f759916b221339570ae7",
-   "name": "nb1985",
-   "pnl": 494448,
-   "roi": 0.0663,
-   "markets": 115,
-   "hedge_rate": 0.008
+   "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
+   "name": "ax2026",
+   "pnl": 574073,
+   "roi": 0.3413,
+   "markets": 1855,
+   "hedge_rate": 0.011
   },
   {
    "wallet": "0x95c6c9a6727ed203e97230dda61ab19a020e1508",
    "name": "DelidelaDele",
-   "pnl": 405717,
-   "roi": 0.1869,
-   "markets": 137,
+   "pnl": 418149,
+   "roi": 0.1902,
+   "markets": 145,
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x285faa3e3d1465cf3ff1bff1e1d14891f5b8495f",
-   "name": "yabanci",
-   "pnl": 378516,
-   "roi": 0.0542,
-   "markets": 338,
-   "hedge_rate": 0.037
+   "wallet": "0x5152b2e40e8e98d8b6fad95157b37b8acacb200d",
+   "name": "R2D2RS",
+   "pnl": 361012,
+   "roi": 0.4489,
+   "markets": 19,
+   "hedge_rate": 0.0
   },
   {
-   "wallet": "0x0235dc24b38772bf3339a9e5ec5db3d3a05fcee5",
-   "name": "darkumbreon88",
-   "pnl": 345308,
-   "roi": 0.0523,
-   "markets": 4366,
-   "hedge_rate": 0.027
+   "wallet": "0x2112103a575ebfc82e352e875ce22544fc12b871",
+   "name": "Cheongkokhin",
+   "pnl": 333163,
+   "roi": 0.6248,
+   "markets": 34,
+   "hedge_rate": 0.0
+  },
+  {
+   "wallet": "0xc95ed399d2fbaec9461f2abd70e0d96df1921288",
+   "name": "Siddhartha1",
+   "pnl": 307929,
+   "roi": 0.0659,
+   "markets": 462,
+   "hedge_rate": 0.076
   },
   {
    "wallet": "0x61a3f1ef9c9618f532eb49f0cb260486c168e508",
@@ -339,75 +339,75 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x0b5e2874b65238b1f1d331e7c91aab4ae3af9367",
-   "name": "luckycat888888",
-   "pnl": 291267,
-   "roi": 0.1022,
-   "markets": 619,
-   "hedge_rate": 0.03
-  },
-  {
-   "wallet": "0x2112103a575ebfc82e352e875ce22544fc12b871",
-   "name": "Cheongkokhin",
-   "pnl": 289657,
-   "roi": 0.5649,
-   "markets": 33,
-   "hedge_rate": 0.0
-  },
-  {
-   "wallet": "0x5152b2e40e8e98d8b6fad95157b37b8acacb200d",
-   "name": "R2D2RS",
-   "pnl": 289557,
-   "roi": 0.3967,
-   "markets": 18,
-   "hedge_rate": 0.0
+   "wallet": "0xd776f0a066fd3014ecfac89cfd414440982bffeb",
+   "name": "bomber",
+   "pnl": 299010,
+   "roi": 0.0556,
+   "markets": 513,
+   "hedge_rate": 0.046
   },
   {
    "wallet": "0x7d2f82da7ae8c910bd1e89475be705d313daef1a",
    "name": "TheOpportunist",
-   "pnl": 278242,
-   "roi": 0.0808,
-   "markets": 279,
+   "pnl": 297303,
+   "roi": 0.085,
+   "markets": 270,
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0xaa6c296af0ceea224b56fb7ee1e9cab1ccabe2d0",
-   "name": "ax2026",
-   "pnl": 248433,
-   "roi": 0.2319,
-   "markets": 1599,
-   "hedge_rate": 0.001
+   "wallet": "0x45185b026c729f2caf1b01f6230db5d22e81db24",
+   "name": "VirIntrepidus",
+   "pnl": 294963,
+   "roi": 0.0967,
+   "markets": 103,
+   "hedge_rate": 0.0
   },
   {
-   "wallet": "0xe567267582b61b63b7f97be977abdd50c0e54fcb",
-   "name": "TMingchan",
-   "pnl": 237696,
-   "roi": 0.1422,
-   "markets": 185,
-   "hedge_rate": 0.021
+   "wallet": "0xf80f9b46df603ac061c7c52e9f98b2a703e15b8e",
+   "name": "dergooner",
+   "pnl": 269898,
+   "roi": 0.3419,
+   "markets": 22,
+   "hedge_rate": 0.0
   },
   {
-   "wallet": "0xc4a68d127318fd917a188c35e839a0707e374e4e",
-   "name": "Raisuu",
-   "pnl": 191046,
-   "roi": 0.2239,
-   "markets": 66,
+   "wallet": "0x3c66ff62e1b872b1381678c9855bb5b73efc0491",
+   "name": "Libratus007",
+   "pnl": 254854,
+   "roi": 0.5537,
+   "markets": 44,
    "hedge_rate": 0.0
   },
   {
    "wallet": "0xa3fec54e1310fb6a05191420c9d44df4087caac5",
    "name": "tian888",
-   "pnl": 168619,
-   "roi": 0.187,
-   "markets": 228,
-   "hedge_rate": 0.034
+   "pnl": 194779,
+   "roi": 0.1996,
+   "markets": 240,
+   "hedge_rate": 0.037
+  },
+  {
+   "wallet": "0x054964a95e2cb3fc2105a62a1edf3da44979c052",
+   "name": "COMEONDUDE",
+   "pnl": 187214,
+   "roi": 0.1119,
+   "markets": 58,
+   "hedge_rate": 0.0
+  },
+  {
+   "wallet": "0x2c866881290c2197960f06448d3a236d9f20d939",
+   "name": "ropetard",
+   "pnl": 187173,
+   "roi": 0.0531,
+   "markets": 268,
+   "hedge_rate": 0.243
   },
   {
    "wallet": "0x885ffdf360e5b0b6e6acb963fb3f8ba2344c8ed9",
    "name": "forecastication4",
-   "pnl": 159383,
-   "roi": 0.0652,
-   "markets": 7852,
+   "pnl": 167408,
+   "roi": 0.0641,
+   "markets": 8472,
    "hedge_rate": 0.091
   },
   {
@@ -419,27 +419,11 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x0e555ed11bc172565f9466e81c558f1e88e0ef17",
-   "name": "hovistomaradona",
-   "pnl": 147321,
-   "roi": 0.0605,
-   "markets": 46,
-   "hedge_rate": 0.0
-  },
-  {
-   "wallet": "0x6d98d93b9fa0684f21fa1a2ab475c8ca8b97efe9",
-   "name": "fatfatcat",
-   "pnl": 142354,
-   "roi": 0.1872,
-   "markets": 128,
-   "hedge_rate": 0.067
-  },
-  {
-   "wallet": "0x3c66ff62e1b872b1381678c9855bb5b73efc0491",
-   "name": "Libratus007",
-   "pnl": 138251,
-   "roi": 0.3433,
-   "markets": 41,
+   "wallet": "0x4f53058cc60f2a4bcdfe5670b2da90196e1367d3",
+   "name": "lsiflsliggjriek",
+   "pnl": 138982,
+   "roi": 0.1194,
+   "markets": 17,
    "hedge_rate": 0.0
   },
   {
@@ -451,12 +435,12 @@
    "hedge_rate": 0.0
   },
   {
-   "wallet": "0x054964a95e2cb3fc2105a62a1edf3da44979c052",
-   "name": "COMEONDUDE",
-   "pnl": 118143,
-   "roi": 0.0708,
-   "markets": 58,
-   "hedge_rate": 0.0
+   "wallet": "0x906fd5683ec51f215164f55b06bbee2b0f1288b4",
+   "name": "Moneyloverman",
+   "pnl": 115001,
+   "roi": 0.0823,
+   "markets": 53,
+   "hedge_rate": 0.158
   },
   {
    "wallet": "0x14964aefa2cd7caff7878b3820a690a03c5aa429",
@@ -467,12 +451,20 @@
    "hedge_rate": 0.04
   },
   {
+   "wallet": "0xb320a88b354b77e5d6e26580b82105c976141acb",
+   "name": "arhamgod",
+   "pnl": 96496,
+   "roi": 0.4128,
+   "markets": 45,
+   "hedge_rate": 0.151
+  },
+  {
    "wallet": "0xd6a3f0ec6c4a8ad680d580610c82ca57ff139489",
    "name": "knedloveprovelo",
-   "pnl": 93078,
-   "roi": 0.433,
-   "markets": 93,
-   "hedge_rate": 0.05
+   "pnl": 31914,
+   "roi": 0.3901,
+   "markets": 76,
+   "hedge_rate": 0.179
   }
  ]
 }
