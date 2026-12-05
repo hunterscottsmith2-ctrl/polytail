@@ -1,14 +1,14 @@
 {
- "at": "2026-12-05T14:35:01+00:00",
+ "at": "2026-12-05T14:38:00+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
    "title": "Will Coventry City FC win on 2026-12-05?",
    "pick": "No",
-   "price": 0.835,
+   "price": 0.845,
    "wallets": 3,
    "opposing_wallets": 0,
-   "total_value": 45889,
+   "total_value": 46438,
    "names": [
     "hi774c",
     "darkumbreon88",
@@ -36,10 +36,10 @@
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
    "pick": "Gabriel Santos",
-   "price": 0.48,
+   "price": 0.475,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 50077,
+   "total_value": 49555,
    "names": [
     "VirIntrepidus",
     "ax2026"

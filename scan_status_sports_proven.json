@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T14:34:45+00:00",
+ "at": "2026-12-05T14:37:44+00:00",
  "wallets_watched": 58,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
+  "title": "Will England win the 2026 FIFA World Cup?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-07-20",
   "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
    "pick": "Gabriel Santos",
-   "price": 0.48,
+   "price": 0.475,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 50077,
+   "total_value": 49555,
    "names": [
     "VirIntrepidus",
     "ax2026"
