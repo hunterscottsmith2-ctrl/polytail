@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T21:11:03+00:00",
+ "at": "2026-12-05T21:14:01+00:00",
  "wallets_watched": 58,
  "signals": 0,
- "most_wallets_on_one_side": 2,
+ "most_wallets_on_one_side": 1,
  "wallets_with_rows": 51,
- "rows": 13173,
- "skipped_redeemable_or_no_outcome": 12965,
+ "rows": 13172,
+ "skipped_redeemable_or_no_outcome": 12966,
  "under_min_value": 173,
  "already_ended": 0,
  "ends_too_late": 10,
- "kept": 25,
+ "kept": 23,
  "wallets_needing_extra_pages": 6,
  "wallets_over_3000_rows": 2,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will FC Barcelona win on 2026-12-05?",
+  "title": "Will England win the 2026 FIFA World Cup?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 161746.9879,
-  "end_date": "2026-12-05",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-07-20",
+  "redeemable": true
  },
  "leans_not_alerts": []
 }
