@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T05:58:26+00:00",
+ "at": "2026-12-05T06:01:26+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
  "rows": 10603,
- "skipped_redeemable_or_no_outcome": 10150,
- "under_min_value": 222,
+ "skipped_redeemable_or_no_outcome": 10151,
+ "under_min_value": 221,
  "already_ended": 5,
  "ends_too_late": 50,
  "kept": 176,
@@ -53,28 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
+  "outcome": "Liquid",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-10-19",
   "redeemable": true
  },
- "leans_not_alerts": [
-  {
-   "title": "Map Handicap: VIT (-1.5) vs NIP (+1.5)",
-   "pick": "Vitality",
-   "price": 0.515,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 20190,
-   "names": [
-    "lonmi2511",
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
-   ],
-   "game_start": "2026-12-05T06:00+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "cs2-nip-vit-2026-12-05"
-  }
- ]
+ "leans_not_alerts": []
 }

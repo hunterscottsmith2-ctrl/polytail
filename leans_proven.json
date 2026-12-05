@@ -1,21 +1,5 @@
 {
- "at": "2026-12-05T05:58:26+00:00",
+ "at": "2026-12-05T06:01:26+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": [
-  {
-   "title": "Map Handicap: VIT (-1.5) vs NIP (+1.5)",
-   "pick": "Vitality",
-   "price": 0.515,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 20190,
-   "names": [
-    "lonmi2511",
-    "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
-   ],
-   "game_start": "2026-12-05T06:00+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "cs2-nip-vit-2026-12-05"
-  }
- ]
+ "leans": []
 }
