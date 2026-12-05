@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T16:17:03+00:00",
+ "at": "2026-12-05T16:20:03+00:00",
  "wallets_watched": 102,
  "signals": 1,
  "most_wallets_on_one_side": 4,
  "wallets_with_rows": 85,
- "rows": 23908,
+ "rows": 23911,
  "skipped_redeemable_or_no_outcome": 23243,
- "under_min_value": 592,
+ "under_min_value": 594,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 59,
+ "kept": 60,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-25",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
@@ -84,11 +84,11 @@
    "price": 0.815,
    "wallets": 3,
    "opposing_wallets": 0,
-   "total_value": 44790,
+   "total_value": 42629,
    "names": [
     "hi774c",
-    "darkumbreon88",
-    "forecastication4"
+    "forecastication4",
+    "darkumbreon88"
    ],
    "game_start": "2026-12-05T16:35+00:00",
    "end_date": "2026-12-05",
