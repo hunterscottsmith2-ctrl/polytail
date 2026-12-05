@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T22:11:23+00:00",
+ "at": "2026-12-05T22:14:22+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
- "rows": 23869,
- "skipped_redeemable_or_no_outcome": 23356,
- "under_min_value": 462,
+ "rows": 23866,
+ "skipped_redeemable_or_no_outcome": 23364,
+ "under_min_value": 452,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 37,
+ "kept": 36,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-13",
+  "redeemable": true
  },
  "leans_not_alerts": [
   {
@@ -67,7 +67,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 27588,
+   "total_value": 27606,
    "names": [
     "Mikal25",
     "ax2026"
