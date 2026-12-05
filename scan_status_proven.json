@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T20:13:55+00:00",
+ "at": "2026-12-05T20:16:56+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7858,
+ "rows": 7859,
  "skipped_redeemable_or_no_outcome": 7455,
- "under_min_value": 198,
+ "under_min_value": 199,
  "already_ended": 1,
  "ends_too_late": 20,
  "kept": 184,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will England win the 2026 FIFA World Cup?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-20",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": []
