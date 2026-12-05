@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T00:46:22+00:00",
+ "at": "2026-12-05T00:49:22+00:00",
  "wallets_watched": 74,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 61,
- "rows": 19332,
+ "rows": 19331,
  "skipped_redeemable_or_no_outcome": 14785,
- "under_min_value": 4263,
+ "under_min_value": 4262,
  "already_ended": 6,
  "ends_too_late": 29,
  "kept": 249,
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-07-12",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": []
 }
