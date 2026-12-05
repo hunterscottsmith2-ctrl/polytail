@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T12:56:02+00:00",
+ "at": "2026-12-05T12:59:01+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 84,
- "rows": 23786,
- "skipped_redeemable_or_no_outcome": 23258,
- "under_min_value": 472,
+ "rows": 23787,
+ "skipped_redeemable_or_no_outcome": 23257,
+ "under_min_value": 474,
  "already_ended": 0,
  "ends_too_late": 15,
  "kept": 41,
@@ -67,7 +67,7 @@
    "price": 0.425,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 184120,
+   "total_value": 184204,
    "names": [
     "AML",
     "VirIntrepidus"
