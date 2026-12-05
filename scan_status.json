@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T19:02:09+00:00",
+ "at": "2026-12-05T19:05:10+00:00",
  "wallets_watched": 80,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 68,
- "rows": 21341,
- "skipped_redeemable_or_no_outcome": 17127,
- "under_min_value": 3860,
+ "rows": 21340,
+ "skipped_redeemable_or_no_outcome": 17128,
+ "under_min_value": 3858,
  "already_ended": 5,
  "ends_too_late": 36,
  "kept": 313,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-06-13",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -67,7 +67,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 22156,
+   "total_value": 22159,
    "names": [
     "Mikal25",
     "ax2026"
