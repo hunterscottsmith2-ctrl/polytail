@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T22:44:24+00:00",
+ "at": "2026-12-05T22:47:23+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -67,7 +67,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 27776,
+   "total_value": 27779,
    "names": [
     "Mikal25",
     "ax2026"
