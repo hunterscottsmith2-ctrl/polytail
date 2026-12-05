@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T16:32:03+00:00",
+ "at": "2026-12-05T16:35:02+00:00",
  "wallets_watched": 102,
- "signals": 1,
+ "signals": 0,
  "most_wallets_on_one_side": 4,
  "wallets_with_rows": 85,
- "rows": 23915,
- "skipped_redeemable_or_no_outcome": 23245,
- "under_min_value": 595,
+ "rows": 23919,
+ "skipped_redeemable_or_no_outcome": 23248,
+ "under_min_value": 597,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 61,
+ "kept": 60,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,61 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-25",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
- "leans_not_alerts": [
-  {
-   "title": "Will Manchester United FC win on 2026-12-05?",
-   "pick": "Yes",
-   "price": 0.605,
-   "wallets": 4,
-   "opposing_wallets": 0,
-   "total_value": 777086,
-   "names": [
-    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
-    "Kyn008",
-    "tian888",
-    "hi774c"
-   ],
-   "game_start": "2026-12-05T16:35+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "epl-mun-cov-2026-12-05"
-  },
-  {
-   "title": "Will Coventry City FC win on 2026-12-05?",
-   "pick": "No",
-   "price": 0.815,
-   "wallets": 3,
-   "opposing_wallets": 0,
-   "total_value": 42372,
-   "names": [
-    "hi774c",
-    "forecastication4",
-    "darkumbreon88"
-   ],
-   "game_start": "2026-12-05T16:35+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "epl-mun-cov-2026-12-05"
-  },
-  {
-   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "pick": "No",
-   "price": 0.785,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 338145,
-   "names": [
-    "Kyn008",
-    "hi774c"
-   ],
-   "game_start": "2026-12-05T16:35+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "epl-mun-cov-2026-12-05"
-  }
- ]
+ "leans_not_alerts": []
 }
