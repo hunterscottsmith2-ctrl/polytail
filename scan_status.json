@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T20:38:09+00:00",
+ "at": "2026-12-05T20:41:10+00:00",
  "wallets_watched": 79,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 66,
- "rows": 21309,
- "skipped_redeemable_or_no_outcome": 17148,
- "under_min_value": 3812,
+ "rows": 21310,
+ "skipped_redeemable_or_no_outcome": 17169,
+ "under_min_value": 3792,
  "already_ended": 5,
  "ends_too_late": 35,
  "kept": 309,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-06-25",
   "redeemable": true
  },
  "leans_not_alerts": [
