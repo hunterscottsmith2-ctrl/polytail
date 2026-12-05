@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T19:26:21+00:00",
+ "at": "2026-12-05T19:29:23+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
  "rows": 23896,
- "skipped_redeemable_or_no_outcome": 23308,
- "under_min_value": 520,
+ "skipped_redeemable_or_no_outcome": 23309,
+ "under_min_value": 518,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 54,
+ "kept": 55,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,21 +53,36 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-25",
+  "redeemable": true
  },
  "leans_not_alerts": [
+  {
+   "title": "Will FC Barcelona win on 2026-12-05?",
+   "pick": "No",
+   "price": 0.175,
+   "wallets": 2,
+   "opposing_wallets": 1,
+   "total_value": 29620,
+   "names": [
+    "bomber",
+    "TheOpportunist"
+   ],
+   "game_start": "2026-12-05T20:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "lal-bar-cel-2026-12-05"
+  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 22159,
+   "total_value": 22161,
    "names": [
     "Mikal25",
     "ax2026"
