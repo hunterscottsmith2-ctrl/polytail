@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T19:32:22+00:00",
+ "at": "2026-12-05T19:35:24+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
- "rows": 23897,
- "skipped_redeemable_or_no_outcome": 23307,
- "under_min_value": 519,
+ "rows": 23898,
+ "skipped_redeemable_or_no_outcome": 23304,
+ "under_min_value": 521,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 57,
+ "kept": 59,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,14 +53,29 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-07-12",
+  "redeemable": true
  },
  "leans_not_alerts": [
+  {
+   "title": "Racing Club de Lens vs. Le Havre AC: O/U 5.5",
+   "pick": "Under",
+   "price": 0.895,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 12777,
+   "names": [
+    "forecastication4",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T19:45+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "fl1-rcl-hac-2026-12-05-more-markets"
+  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",

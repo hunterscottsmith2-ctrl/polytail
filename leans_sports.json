@@ -1,7 +1,22 @@
 {
- "at": "2026-12-05T19:32:22+00:00",
+ "at": "2026-12-05T19:35:24+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
+  {
+   "title": "Racing Club de Lens vs. Le Havre AC: O/U 5.5",
+   "pick": "Under",
+   "price": 0.895,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 12777,
+   "names": [
+    "forecastication4",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T19:45+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "fl1-rcl-hac-2026-12-05-more-markets"
+  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
