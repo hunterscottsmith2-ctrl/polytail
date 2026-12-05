@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T18:08:08+00:00",
- "wallets_watched": 81,
+ "at": "2026-12-05T18:11:08+00:00",
+ "wallets_watched": 80,
  "signals": 0,
  "most_wallets_on_one_side": 3,
- "wallets_with_rows": 69,
- "rows": 21395,
- "skipped_redeemable_or_no_outcome": 17186,
- "under_min_value": 3859,
+ "wallets_with_rows": 68,
+ "rows": 21326,
+ "skipped_redeemable_or_no_outcome": 17119,
+ "under_min_value": 3861,
  "already_ended": 5,
  "ends_too_late": 36,
- "kept": 309,
+ "kept": 305,
  "wallets_needing_extra_pages": 13,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-07-12",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
@@ -66,7 +66,7 @@
    "pick": "UCLA",
    "price": 0.145,
    "wallets": 2,
-   "opposing_wallets": 0,
+   "opposing_wallets": 1,
    "total_value": 22114,
    "names": [
     "Mikal25",
