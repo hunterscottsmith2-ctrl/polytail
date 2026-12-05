@@ -1,5 +1,21 @@
 {
- "at": "2026-12-05T17:35:10+00:00",
+ "at": "2026-12-05T17:38:09+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "Indiana vs. UCLA",
+   "pick": "UCLA",
+   "price": 0.145,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 22112,
+   "names": [
+    "Mikal25",
+    "ax2026"
+   ],
+   "game_start": "2026-12-06T01:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "cfb-ind-ucla-2026-12-05"
+  }
+ ]
 }

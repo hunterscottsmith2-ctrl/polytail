@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T17:35:10+00:00",
+ "at": "2026-12-05T17:38:09+00:00",
  "wallets_watched": 81,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 68,
- "rows": 21374,
+ "rows": 21393,
  "skipped_redeemable_or_no_outcome": 17183,
- "under_min_value": 3847,
+ "under_min_value": 3865,
  "already_ended": 5,
  "ends_too_late": 36,
- "kept": 303,
+ "kept": 304,
  "wallets_needing_extra_pages": 13,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will United States vs. Paraguay end in a draw?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-13",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "Indiana vs. UCLA",
+   "pick": "UCLA",
+   "price": 0.145,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 22112,
+   "names": [
+    "Mikal25",
+    "ax2026"
+   ],
+   "game_start": "2026-12-06T01:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "cfb-ind-ucla-2026-12-05"
+  }
+ ]
 }

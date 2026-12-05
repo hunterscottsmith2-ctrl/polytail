@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T17:35:00+00:00",
+ "at": "2026-12-05T17:37:59+00:00",
  "wallets_watched": 58,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Manchester United FC win on 2026-12-05?",
-  "outcome": "Yes",
-  "outcome_index": 0,
-  "current_value": 1020304.7046,
-  "end_date": "2026-12-05",
-  "redeemable": false
+  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
+  "outcome": "Liquid",
+  "outcome_index": 1,
+  "current_value": 0.0,
+  "end_date": "2026-10-19",
+  "redeemable": true
  },
  "leans_not_alerts": []
 }
