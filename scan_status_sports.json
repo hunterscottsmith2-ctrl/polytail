@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T19:44:21+00:00",
+ "at": "2026-12-05T19:47:22+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 84,
  "rows": 23882,
- "skipped_redeemable_or_no_outcome": 23319,
- "under_min_value": 497,
+ "skipped_redeemable_or_no_outcome": 23318,
+ "under_min_value": 498,
  "already_ended": 0,
  "ends_too_late": 14,
  "kept": 52,
@@ -53,29 +53,14 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will United States vs. Paraguay end in a draw?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-13",
+  "end_date": "2026-06-25",
   "redeemable": true
  },
  "leans_not_alerts": [
-  {
-   "title": "Racing Club de Lens vs. Le Havre AC: O/U 5.5",
-   "pick": "Under",
-   "price": 0.895,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 12777,
-   "names": [
-    "forecastication4",
-    "hi774c"
-   ],
-   "game_start": "2026-12-05T19:45+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "fl1-rcl-hac-2026-12-05-more-markets"
-  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
