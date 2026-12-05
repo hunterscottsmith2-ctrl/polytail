@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T15:07:40+00:00",
+ "at": "2026-12-05T15:10:40+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7830,
- "skipped_redeemable_or_no_outcome": 7405,
- "under_min_value": 228,
+ "rows": 7829,
+ "skipped_redeemable_or_no_outcome": 7406,
+ "under_min_value": 227,
  "already_ended": 1,
  "ends_too_late": 21,
- "kept": 175,
+ "kept": 174,
  "wallets_needing_extra_pages": 4,
  "wallets_over_3000_rows": 0,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
-  "outcome_index": 1,
+  "title": "Will AC Monza win on 2026-08-29?",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-08-29",
   "redeemable": true
  },
  "leans_not_alerts": []
