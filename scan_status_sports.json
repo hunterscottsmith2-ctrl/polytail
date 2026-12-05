@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T13:53:01+00:00",
+ "at": "2026-12-05T13:56:01+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 84,
- "rows": 23827,
- "skipped_redeemable_or_no_outcome": 23227,
- "under_min_value": 535,
+ "rows": 23831,
+ "skipped_redeemable_or_no_outcome": 23226,
+ "under_min_value": 539,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 51,
+ "kept": 52,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -64,10 +64,10 @@
   {
    "title": "Will Coventry City FC win on 2026-12-05?",
    "pick": "No",
-   "price": 0.815,
+   "price": 0.825,
    "wallets": 3,
    "opposing_wallets": 0,
-   "total_value": 44790,
+   "total_value": 45339,
    "names": [
     "hi774c",
     "darkumbreon88",
