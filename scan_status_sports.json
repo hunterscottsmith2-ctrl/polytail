@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T12:44:01+00:00",
+ "at": "2026-12-05T12:47:01+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 84,
- "rows": 23781,
- "skipped_redeemable_or_no_outcome": 23255,
- "under_min_value": 468,
+ "rows": 23782,
+ "skipped_redeemable_or_no_outcome": 23258,
+ "under_min_value": 467,
  "already_ended": 0,
  "ends_too_late": 15,
- "kept": 43,
+ "kept": 42,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-25",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
@@ -67,7 +67,7 @@
    "price": 0.425,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 184091,
+   "total_value": 184111,
    "names": [
     "AML",
     "VirIntrepidus"
