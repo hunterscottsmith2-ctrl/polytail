@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T14:47:00+00:00",
+ "at": "2026-12-05T14:50:01+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 4,
  "wallets_with_rows": 85,
- "rows": 23868,
- "skipped_redeemable_or_no_outcome": 23232,
- "under_min_value": 563,
+ "rows": 23869,
+ "skipped_redeemable_or_no_outcome": 23230,
+ "under_min_value": 565,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 59,
+ "kept": 60,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Sweden win on 2026-06-25?",
+  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 0.0,
-  "end_date": "2026-06-25",
-  "redeemable": true
+  "current_value": 870.2794,
+  "end_date": "2028-11-08",
+  "redeemable": false
  },
  "leans_not_alerts": [
   {
    "title": "Will Manchester United FC win on 2026-12-05?",
    "pick": "Yes",
-   "price": 0.565,
+   "price": 0.555,
    "wallets": 4,
    "opposing_wallets": 0,
-   "total_value": 647413,
+   "total_value": 712864,
    "names": [
     "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
     "Kyn008",
@@ -97,10 +97,10 @@
   {
    "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
    "pick": "No",
-   "price": 0.735,
+   "price": 0.725,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 313454,
+   "total_value": 310681,
    "names": [
     "Kyn008",
     "hi774c"

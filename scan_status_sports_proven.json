@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T14:46:44+00:00",
+ "at": "2026-12-05T14:49:44+00:00",
  "wallets_watched": 58,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will France win on 2026-06-16?",
-  "outcome": "No",
-  "outcome_index": 1,
+  "title": "Will England win the 2026 FIFA World Cup?",
+  "outcome": "Yes",
+  "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-16",
+  "end_date": "2026-07-20",
   "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "Will Manchester United FC win on 2026-12-05?",
    "pick": "Yes",
-   "price": 0.565,
+   "price": 0.555,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 526135,
+   "total_value": 593733,
    "names": [
     "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
     "tian888"
