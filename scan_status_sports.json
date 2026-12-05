@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T22:20:20+00:00",
+ "at": "2026-12-05T22:23:22+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
- "wallets_with_rows": 84,
- "rows": 23854,
+ "wallets_with_rows": 85,
+ "rows": 23855,
  "skipped_redeemable_or_no_outcome": 23381,
  "under_min_value": 430,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 29,
+ "kept": 30,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,12 +53,12 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-25",
+  "redeemable": true
  },
  "leans_not_alerts": [
   {
@@ -67,7 +67,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 27649,
+   "total_value": 27680,
    "names": [
     "Mikal25",
     "ax2026"
