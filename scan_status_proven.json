@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T11:25:27+00:00",
+ "at": "2026-12-05T11:28:27+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7785,
+ "rows": 7786,
  "skipped_redeemable_or_no_outcome": 7387,
- "under_min_value": 208,
+ "under_min_value": 209,
  "already_ended": 1,
  "ends_too_late": 20,
  "kept": 169,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
-  "outcome": "Yes",
-  "outcome_index": 0,
+  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
+  "outcome": "Liquid",
+  "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-10-19",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -67,7 +67,7 @@
    "price": 0.735,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 353799,
+   "total_value": 353873,
    "names": [
     "juice-fruit",
     "dergooner"
