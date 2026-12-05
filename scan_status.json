@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T17:26:08+00:00",
+ "at": "2026-12-05T17:29:09+00:00",
  "wallets_watched": 81,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 68,
- "rows": 21315,
+ "rows": 21317,
  "skipped_redeemable_or_no_outcome": 17182,
  "under_min_value": 3792,
  "already_ended": 5,
  "ends_too_late": 36,
- "kept": 300,
+ "kept": 302,
  "wallets_needing_extra_pages": 13,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
