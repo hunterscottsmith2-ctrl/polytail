@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T16:08:02+00:00",
+ "at": "2026-12-05T16:11:02+00:00",
  "wallets_watched": 102,
  "signals": 1,
  "most_wallets_on_one_side": 4,
  "wallets_with_rows": 85,
- "rows": 23905,
- "skipped_redeemable_or_no_outcome": 23236,
- "under_min_value": 592,
+ "rows": 23906,
+ "skipped_redeemable_or_no_outcome": 23237,
+ "under_min_value": 593,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 63,
+ "kept": 62,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -64,10 +64,10 @@
   {
    "title": "Will Manchester United FC win on 2026-12-05?",
    "pick": "Yes",
-   "price": 0.595,
+   "price": 0.605,
    "wallets": 4,
    "opposing_wallets": 0,
-   "total_value": 764242,
+   "total_value": 777086,
    "names": [
     "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
     "Kyn008",
