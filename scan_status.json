@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T11:13:40+00:00",
+ "at": "2026-12-05T11:16:40+00:00",
  "wallets_watched": 83,
  "signals": 0,
  "most_wallets_on_one_side": 3,
  "wallets_with_rows": 71,
  "rows": 21284,
  "skipped_redeemable_or_no_outcome": 17184,
- "under_min_value": 3762,
+ "under_min_value": 3763,
  "already_ended": 5,
  "ends_too_late": 35,
- "kept": 298,
+ "kept": 297,
  "wallets_needing_extra_pages": 13,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
@@ -53,29 +53,14 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will United States vs. Paraguay end in a draw?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-06-13",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
  "leans_not_alerts": [
-  {
-   "title": "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
-   "pick": "G2",
-   "price": 0.265,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 104528,
-   "names": [
-    "lllllllIlll",
-    "CORGII"
-   ],
-   "game_start": "2026-12-05T11:15+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "cs2-g2-ts7-2026-12-05"
-  },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
    "pick": "Gabriel Santos",
