@@ -1,7 +1,24 @@
 {
- "at": "2026-12-05T14:41:01+00:00",
+ "at": "2026-12-05T14:44:00+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
+  {
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "pick": "Yes",
+   "price": 0.575,
+   "wallets": 4,
+   "opposing_wallets": 0,
+   "total_value": 652896,
+   "names": [
+    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+    "Kyn008",
+    "tian888",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
   {
    "title": "Will Coventry City FC win on 2026-12-05?",
    "pick": "No",
@@ -19,15 +36,15 @@
    "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
-   "title": "Will Manchester United FC win on 2026-12-05?",
-   "pick": "Yes",
-   "price": 0.585,
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "pick": "No",
+   "price": 0.735,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 589757,
+   "total_value": 313454,
    "names": [
-    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
-    "Kyn008"
+    "Kyn008",
+    "hi774c"
    ],
    "game_start": "2026-12-05T15:00+00:00",
    "end_date": "2026-12-05",
@@ -47,21 +64,6 @@
    "game_start": "2026-12-05T15:00+00:00",
    "end_date": "2026-12-06",
    "event_slug": "ufc-yar-ian1-2026-12-05"
-  },
-  {
-   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "pick": "No",
-   "price": 0.745,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 89603,
-   "names": [
-    "hi774c",
-    "Kyn008"
-   ],
-   "game_start": "2026-12-05T15:00+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",

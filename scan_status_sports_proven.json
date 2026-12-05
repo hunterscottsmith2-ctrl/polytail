@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T14:40:45+00:00",
+ "at": "2026-12-05T14:43:44+00:00",
  "wallets_watched": 58,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 51,
  "rows": 13159,
- "skipped_redeemable_or_no_outcome": 12938,
- "under_min_value": 189,
+ "skipped_redeemable_or_no_outcome": 12936,
+ "under_min_value": 191,
  "already_ended": 0,
  "ends_too_late": 10,
  "kept": 22,
@@ -61,6 +61,21 @@
   "redeemable": true
  },
  "leans_not_alerts": [
+  {
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "pick": "Yes",
+   "price": 0.575,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 532414,
+   "names": [
+    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+    "tian888"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
    "pick": "Gabriel Santos",

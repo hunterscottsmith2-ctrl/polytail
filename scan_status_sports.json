@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T14:41:01+00:00",
+ "at": "2026-12-05T14:44:00+00:00",
  "wallets_watched": 102,
- "signals": 0,
- "most_wallets_on_one_side": 3,
- "wallets_with_rows": 85,
- "rows": 23868,
- "skipped_redeemable_or_no_outcome": 23222,
- "under_min_value": 573,
+ "signals": 1,
+ "most_wallets_on_one_side": 4,
+ "wallets_with_rows": 84,
+ "rows": 23865,
+ "skipped_redeemable_or_no_outcome": 23224,
+ "under_min_value": 569,
  "already_ended": 0,
  "ends_too_late": 14,
- "kept": 59,
+ "kept": 58,
  "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -62,6 +62,23 @@
  },
  "leans_not_alerts": [
   {
+   "title": "Will Manchester United FC win on 2026-12-05?",
+   "pick": "Yes",
+   "price": 0.575,
+   "wallets": 4,
+   "opposing_wallets": 0,
+   "total_value": 652896,
+   "names": [
+    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
+    "Kyn008",
+    "tian888",
+    "hi774c"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-05",
+   "event_slug": "epl-mun-cov-2026-12-05"
+  },
+  {
    "title": "Will Coventry City FC win on 2026-12-05?",
    "pick": "No",
    "price": 0.845,
@@ -78,15 +95,15 @@
    "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
-   "title": "Will Manchester United FC win on 2026-12-05?",
-   "pick": "Yes",
-   "price": 0.585,
+   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
+   "pick": "No",
+   "price": 0.735,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 589757,
+   "total_value": 313454,
    "names": [
-    "0x5966Db1fE50763C9e3C014d756369BAd07E1F804-1777648534241",
-    "Kyn008"
+    "Kyn008",
+    "hi774c"
    ],
    "game_start": "2026-12-05T15:00+00:00",
    "end_date": "2026-12-05",
@@ -106,21 +123,6 @@
    "game_start": "2026-12-05T15:00+00:00",
    "end_date": "2026-12-06",
    "event_slug": "ufc-yar-ian1-2026-12-05"
-  },
-  {
-   "title": "Will Manchester United FC vs. Coventry City FC end in a draw?",
-   "pick": "No",
-   "price": 0.745,
-   "wallets": 2,
-   "opposing_wallets": 0,
-   "total_value": 89603,
-   "names": [
-    "hi774c",
-    "Kyn008"
-   ],
-   "game_start": "2026-12-05T15:00+00:00",
-   "end_date": "2026-12-05",
-   "event_slug": "epl-mun-cov-2026-12-05"
   },
   {
    "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
