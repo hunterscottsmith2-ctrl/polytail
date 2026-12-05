@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T14:16:59+00:00",
+ "at": "2026-12-05T14:20:01+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -21,10 +21,10 @@
   {
    "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
    "pick": "Yaroslav Amosov",
-   "price": 0.425,
+   "price": 0.435,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 192041,
+   "total_value": 196569,
    "names": [
     "AML",
     "VirIntrepidus"
