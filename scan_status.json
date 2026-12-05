@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T09:31:38+00:00",
- "wallets_watched": 72,
+ "at": "2026-12-05T09:34:40+00:00",
+ "wallets_watched": 83,
  "signals": 0,
  "most_wallets_on_one_side": 3,
- "wallets_with_rows": 59,
- "rows": 18410,
- "skipped_redeemable_or_no_outcome": 13764,
- "under_min_value": 4352,
- "already_ended": 6,
- "ends_too_late": 29,
- "kept": 259,
- "wallets_needing_extra_pages": 11,
+ "wallets_with_rows": 69,
+ "rows": 21241,
+ "skipped_redeemable_or_no_outcome": 17177,
+ "under_min_value": 3731,
+ "already_ended": 5,
+ "ends_too_late": 35,
+ "kept": 293,
+ "wallets_needing_extra_pages": 13,
  "wallets_over_3000_rows": 1,
  "sample_keys": [
   "archived",
@@ -60,5 +60,21 @@
   "end_date": "2026-06-25",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "pick": "Gabriel Santos",
+   "price": 0.475,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 49555,
+   "names": [
+    "VirIntrepidus",
+    "ax2026"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-gab6-luk12-2026-12-05"
+  }
+ ]
 }

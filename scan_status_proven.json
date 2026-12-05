@@ -1,17 +1,17 @@
 {
- "at": "2026-12-05T09:31:27+00:00",
+ "at": "2026-12-05T09:34:28+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 10632,
- "skipped_redeemable_or_no_outcome": 10155,
- "under_min_value": 239,
- "already_ended": 5,
- "ends_too_late": 50,
- "kept": 183,
- "wallets_needing_extra_pages": 5,
- "wallets_over_3000_rows": 1,
+ "rows": 7767,
+ "skipped_redeemable_or_no_outcome": 7382,
+ "under_min_value": 195,
+ "already_ended": 1,
+ "ends_too_late": 20,
+ "kept": 169,
+ "wallets_needing_extra_pages": 4,
+ "wallets_over_3000_rows": 0,
  "sample_keys": [
   "archived",
   "avg_price",
@@ -53,12 +53,28 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
+  "title": "Lionel Messi: 1+ goals",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-07-12",
   "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "pick": "Gabriel Santos",
+   "price": 0.475,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 49555,
+   "names": [
+    "VirIntrepidus",
+    "ax2026"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-gab6-luk12-2026-12-05"
+  }
+ ]
 }
