@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T20:11:11+00:00",
- "wallets_watched": 80,
+ "at": "2026-12-05T20:14:09+00:00",
+ "wallets_watched": 79,
  "signals": 0,
  "most_wallets_on_one_side": 3,
- "wallets_with_rows": 67,
- "rows": 21307,
+ "wallets_with_rows": 66,
+ "rows": 21311,
  "skipped_redeemable_or_no_outcome": 17144,
- "under_min_value": 3811,
+ "under_min_value": 3815,
  "already_ended": 5,
  "ends_too_late": 35,
  "kept": 312,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Lionel Messi: 1+ goals",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-07-12",
+  "end_date": "2026-06-25",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -66,7 +66,7 @@
    "pick": "UCLA",
    "price": 0.145,
    "wallets": 2,
-   "opposing_wallets": 1,
+   "opposing_wallets": 0,
    "total_value": 22533,
    "names": [
     "Mikal25",
