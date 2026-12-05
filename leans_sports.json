@@ -1,5 +1,36 @@
 {
- "at": "2026-12-05T10:13:48+00:00",
+ "at": "2026-12-05T10:16:50+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
- "leans": []
+ "leans": [
+  {
+   "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "pick": "Yaroslav Amosov",
+   "price": 0.425,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 182585,
+   "names": [
+    "AML",
+    "VirIntrepidus"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-yar-ian1-2026-12-05"
+  },
+  {
+   "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "pick": "Gabriel Santos",
+   "price": 0.475,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 49555,
+   "names": [
+    "VirIntrepidus",
+    "ax2026"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-gab6-luk12-2026-12-05"
+  }
+ ]
 }

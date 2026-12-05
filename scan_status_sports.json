@@ -1,16 +1,16 @@
 {
- "at": "2026-12-05T10:13:48+00:00",
- "wallets_watched": 86,
+ "at": "2026-12-05T10:16:50+00:00",
+ "wallets_watched": 102,
  "signals": 0,
- "most_wallets_on_one_side": 1,
- "wallets_with_rows": 71,
- "rows": 20298,
- "skipped_redeemable_or_no_outcome": 19913,
- "under_min_value": 349,
+ "most_wallets_on_one_side": 2,
+ "wallets_with_rows": 84,
+ "rows": 23715,
+ "skipped_redeemable_or_no_outcome": 23262,
+ "under_min_value": 402,
  "already_ended": 0,
- "ends_too_late": 11,
- "kept": 25,
- "wallets_needing_extra_pages": 10,
+ "ends_too_late": 15,
+ "kept": 36,
+ "wallets_needing_extra_pages": 12,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
   "archived",
@@ -53,12 +53,43 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-13",
+  "redeemable": true
  },
- "leans_not_alerts": []
+ "leans_not_alerts": [
+  {
+   "title": "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+   "pick": "Yaroslav Amosov",
+   "price": 0.425,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 182585,
+   "names": [
+    "AML",
+    "VirIntrepidus"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-yar-ian1-2026-12-05"
+  },
+  {
+   "title": "UFC Fight Night: Gabriel Santos vs. Luke Riley (Featherweight, Main Card)",
+   "pick": "Gabriel Santos",
+   "price": 0.475,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 49555,
+   "names": [
+    "VirIntrepidus",
+    "ax2026"
+   ],
+   "game_start": "2026-12-05T15:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "ufc-gab6-luk12-2026-12-05"
+  }
+ ]
 }
