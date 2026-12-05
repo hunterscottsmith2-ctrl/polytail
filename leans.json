@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T18:59:09+00:00",
+ "at": "2026-12-05T19:02:09+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -8,7 +8,7 @@
    "price": 0.145,
    "wallets": 2,
    "opposing_wallets": 1,
-   "total_value": 22153,
+   "total_value": 22156,
    "names": [
     "Mikal25",
     "ax2026"
