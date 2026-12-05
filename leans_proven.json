@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T11:22:27+00:00",
+ "at": "2026-12-05T11:25:27+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
   {
@@ -8,7 +8,7 @@
    "price": 0.735,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 353647,
+   "total_value": 353799,
    "names": [
     "juice-fruit",
     "dergooner"
