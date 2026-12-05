@@ -1,5 +1,5 @@
 {
- "at": "2026-12-05T05:25:15+00:00",
+ "at": "2026-12-05T05:28:15+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
@@ -67,7 +67,7 @@
    "price": 0.515,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 14434,
+   "total_value": 14490,
    "names": [
     "lonmi2511",
     "0xC9BFc7986767173b4f1c3FC9B2c6b255F"
