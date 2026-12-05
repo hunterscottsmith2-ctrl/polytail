@@ -1,15 +1,15 @@
 {
- "at": "2026-12-05T11:52:40+00:00",
+ "at": "2026-12-05T11:55:41+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7793,
+ "rows": 7796,
  "skipped_redeemable_or_no_outcome": 7388,
- "under_min_value": 215,
+ "under_min_value": 217,
  "already_ended": 1,
  "ends_too_late": 20,
- "kept": 169,
+ "kept": 170,
  "wallets_needing_extra_pages": 4,
  "wallets_over_3000_rows": 0,
  "sample_keys": [
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will AC Monza win on 2026-08-29?",
-  "outcome": "Yes",
+  "title": "Counter-Strike: THUNDER dOWNUNDER vs BIG (BO1) - IEM Cologne Major Stage 1",
+  "outcome": "THUNDER dOWNUNDER",
   "outcome_index": 0,
   "current_value": 0.0,
-  "end_date": "2026-08-29",
+  "end_date": "2026-06-03",
   "redeemable": true
  },
  "leans_not_alerts": [
@@ -67,7 +67,7 @@
    "price": 0.735,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 354913,
+   "total_value": 354935,
    "names": [
     "juice-fruit",
     "dergooner"
