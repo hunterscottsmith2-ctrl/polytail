@@ -1,12 +1,12 @@
 {
- "at": "2026-12-05T16:04:41+00:00",
+ "at": "2026-12-05T16:07:42+00:00",
  "wallets_watched": 37,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 33,
- "rows": 7829,
- "skipped_redeemable_or_no_outcome": 7411,
- "under_min_value": 224,
+ "rows": 7827,
+ "skipped_redeemable_or_no_outcome": 7412,
+ "under_min_value": 221,
  "already_ended": 1,
  "ends_too_late": 21,
  "kept": 172,
@@ -53,11 +53,11 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Counter-Strike: fnatic vs Liquid (BO3) - 1win Private Club #2 Playoffs",
-  "outcome": "Liquid",
+  "title": "Will France win on 2026-06-16?",
+  "outcome": "No",
   "outcome_index": 1,
   "current_value": 0.0,
-  "end_date": "2026-10-19",
+  "end_date": "2026-06-16",
   "redeemable": true
  },
  "leans_not_alerts": []
