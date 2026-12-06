@@ -1,7 +1,22 @@
 {
- "at": "2026-12-06T00:11:25+00:00",
+ "at": "2026-12-06T00:14:27+00:00",
  "note": "2+ watched wallets agree; NOT alerts, not graded",
  "leans": [
+  {
+   "title": "North Texas vs. UTSA: O/U 57.5",
+   "pick": "Over",
+   "price": 0.515,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 31438,
+   "names": [
+    "justwins",
+    "Siddhartha1"
+   ],
+   "game_start": "2026-12-06T01:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "cfb-ntx-utsa-2026-12-05"
+  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",

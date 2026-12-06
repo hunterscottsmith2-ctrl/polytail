@@ -1,15 +1,15 @@
 {
- "at": "2026-12-06T00:11:25+00:00",
+ "at": "2026-12-06T00:14:27+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
  "rows": 22997,
- "skipped_redeemable_or_no_outcome": 22548,
+ "skipped_redeemable_or_no_outcome": 22547,
  "under_min_value": 400,
  "already_ended": 8,
  "ends_too_late": 13,
- "kept": 28,
+ "kept": 29,
  "wallets_needing_extra_pages": 11,
  "wallets_over_3000_rows": 3,
  "sample_keys": [
@@ -53,14 +53,29 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will Sweden win on 2026-06-25?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-25",
+  "redeemable": true
  },
  "leans_not_alerts": [
+  {
+   "title": "North Texas vs. UTSA: O/U 57.5",
+   "pick": "Over",
+   "price": 0.515,
+   "wallets": 2,
+   "opposing_wallets": 0,
+   "total_value": 31438,
+   "names": [
+    "justwins",
+    "Siddhartha1"
+   ],
+   "game_start": "2026-12-06T01:00+00:00",
+   "end_date": "2026-12-06",
+   "event_slug": "cfb-ntx-utsa-2026-12-05"
+  },
   {
    "title": "Indiana vs. UCLA",
    "pick": "UCLA",
