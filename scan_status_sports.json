@@ -1,12 +1,12 @@
 {
- "at": "2026-12-06T00:17:27+00:00",
+ "at": "2026-12-06T00:20:26+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
  "wallets_with_rows": 85,
  "rows": 22998,
- "skipped_redeemable_or_no_outcome": 22551,
- "under_min_value": 397,
+ "skipped_redeemable_or_no_outcome": 22550,
+ "under_min_value": 398,
  "already_ended": 8,
  "ends_too_late": 13,
  "kept": 29,
@@ -53,21 +53,21 @@
   "verified"
  ],
  "sample_row": {
-  "title": "Will Donald Trump win the 2028 Republican presidential nomination?",
+  "title": "Will United States vs. Paraguay end in a draw?",
   "outcome": "Yes",
   "outcome_index": 0,
-  "current_value": 870.2794,
-  "end_date": "2028-11-08",
-  "redeemable": false
+  "current_value": 0.0,
+  "end_date": "2026-06-13",
+  "redeemable": true
  },
  "leans_not_alerts": [
   {
    "title": "North Texas vs. UTSA: O/U 57.5",
    "pick": "Over",
-   "price": 0.515,
+   "price": 0.505,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 31438,
+   "total_value": 30828,
    "names": [
     "justwins",
     "Siddhartha1"
