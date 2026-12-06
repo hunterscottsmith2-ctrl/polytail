@@ -1,13 +1,13 @@
 {
- "at": "2026-12-06T00:29:28+00:00",
+ "at": "2026-12-06T00:32:27+00:00",
  "wallets_watched": 102,
  "signals": 0,
  "most_wallets_on_one_side": 2,
- "wallets_with_rows": 85,
- "rows": 22999,
+ "wallets_with_rows": 84,
+ "rows": 22997,
  "skipped_redeemable_or_no_outcome": 22549,
  "under_min_value": 400,
- "already_ended": 8,
+ "already_ended": 6,
  "ends_too_late": 13,
  "kept": 29,
  "wallets_needing_extra_pages": 11,
@@ -64,10 +64,10 @@
   {
    "title": "North Texas vs. UTSA: O/U 57.5",
    "pick": "Over",
-   "price": 0.515,
+   "price": 0.505,
    "wallets": 2,
    "opposing_wallets": 0,
-   "total_value": 31438,
+   "total_value": 30828,
    "names": [
     "justwins",
     "Siddhartha1"
